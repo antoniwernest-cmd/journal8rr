@@ -1,0 +1,30 @@
+/* Distinct story colours leave answer and completion colours consistent. */
+#app .test-shell{background:var(--story-bg)!important}
+#app .bike-shell{background:var(--story-ink)!important}
+#app .bike-shell .wordmark{color:#fff8e9!important}
+body:has(#app .test-shell){background:var(--story-bg)!important}
+#app .wordmark,#app .test-card h2,#app .reading-card h2{color:var(--story-ink)!important}
+#app .test-tools button.active:not(:has(.tab-complete)){background:var(--story-main)!important;border-color:var(--story-main)!important;color:white!important}
+#app .test-card{border-color:var(--story-edge)!important}
+#app .test-shell .progress-track{background:var(--story-soft)!important}
+#app .test-shell .progress-fill{background:var(--story-main)!important}
+#app .language-card{background-color:#fffdf2!important;background-image:linear-gradient(90deg,transparent 25px,#e2a6a688 25px,#e2a6a688 27px,transparent 27px),repeating-linear-gradient(0deg,transparent 0px,transparent 33px,#aec3c752 34px,#aec3c752 35px)!important;padding-left:36px!important;position:relative}
+#app .language-card::before{content:'';position:absolute;top:60px;bottom:12px;left:8px;width:9px;background:radial-gradient(circle at 50% 8px,#d5d6cc 0 3px,transparent 3.5px) 0 0/9px 52px;pointer-events:none}
+#app .language-card .sentence-row{background:#fffdf2b8!important;border-left:0!important;border-bottom:1px solid #aabcc0!important;border-radius:0!important;padding-left:0!important}
+#app .language-card .sentence-word-bank{background:#f2ecd7!important}
+#app .short-answer-question .tick-question-body{grid-template-columns:minmax(0,1fr) max-content!important;align-items:center!important;gap:12px!important}
+#app .short-answer-question .question-illustration{width:100%!important;max-width:none!important;height:100%!important;max-height:none!important;object-fit:contain!important;min-height:0}
+#app .short-answer-question .tick-options{flex-direction:column!important;flex-wrap:nowrap!important;justify-content:center!important;align-items:stretch!important;width:max-content!important;max-width:100%!important}
+#app .short-answer-question .tick-option{width:max-content!important;max-width:100%!important;min-height:44px!important;align-self:start;padding:7px 12px!important}
+#app .illustrated-questions .tick-question-body{display:grid!important;min-height:0!important;align-items:stretch!important;gap:8px!important}
+#app .illustrated-questions .tick-questions{display:grid!important}
+#app .illustrated-questions .question-illustration{height:100%!important;width:100%!important;max-height:none!important;max-width:none!important;min-height:0!important;object-fit:contain!important}
+#app .illustrated-questions .tick-question-body.question-stacked .tick-options{flex-direction:row!important;flex-wrap:wrap!important;justify-content:center!important;justify-self:center!important}
+#app .illustrated-questions .tick-question-body:not(.question-stacked) .tick-options{flex-direction:column!important;flex-wrap:nowrap!important;max-width:100%!important;min-width:0!important}
+#app .illustrated-questions .tick-option span{white-space:normal!important}
+#app .illustrated-questions .tick-option{min-width:0!important;flex-shrink:1!important}
+#app .illustrated-questions .tick-option span{min-width:0!important;overflow-wrap:normal!important}
+#app .content-word-caption>strong{white-space:nowrap!important;overflow-wrap:normal!important}
+@media(orientation:portrait){#app .short-answer-question .tick-question-body{grid-template-columns:minmax(0,1fr)!important;grid-template-rows:minmax(0,1fr) auto!important;gap:5px!important}#app .short-answer-question .tick-options{flex-direction:row!important;flex-wrap:wrap!important;justify-self:center!important;justify-content:center!important}#app .language-card{padding-left:27px!important}#app .language-card::before{left:5px}}
+#app .content-word-caption>strong{line-height:1.5!important}
+#app .test-shell.sentence-lines-mode .language-card[data-sentence-fallback] select{min-height:28px!important}

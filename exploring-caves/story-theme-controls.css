@@ -1,0 +1,16 @@
+/* Story identity changes throughout the interface; answer and completion colours stay familiar. */
+#app .test-shell .topbar{background:var(--story-main)!important;border-color:var(--story-main)!important;border-radius:10px}
+#app .test-shell .topbar .wordmark,#app .test-shell .topbar .wordmark small{color:#fff!important}
+#app .test-shell .topbar .wordmark{padding-left:8px}
+#app .test-shell .topbar .badge{background:var(--story-soft)!important;border-color:var(--story-edge)!important;color:var(--story-ink)!important}
+#app .test-shell .test-tools button:not(:has(.tab-complete)):not(.active){background:var(--story-soft)!important;border-color:var(--story-edge)!important;color:var(--story-ink)!important}
+#app .test-shell .test-tools button:disabled{opacity:.64}
+#app .test-shell .test-tools button.active:not(:has(.tab-complete)){background:var(--story-main)!important;color:#fff!important;border-color:var(--story-main)!important}
+#app .test-shell .test-card{border-color:var(--story-edge)!important}
+#app .nine-picture-card .picture-pair{background:var(--story-bg)!important;border-color:var(--story-edge)!important}
+#app .test-shell .test-page-foot{background:var(--story-soft)!important;border-radius:9px}
+#app .story-title-actions .cover-start{background:var(--story-main)!important;border-color:var(--story-ink)!important;box-shadow:0 7px 0 var(--story-ink),0 9px 10px #0002!important}
+#app .story-title-heading{background:var(--story-main);border-radius:10px}
+#app .story-title-heading h1,#app .story-title-heading small{color:white!important}
+#app .story-title-heading>div:first-child{padding-left:8px}
+@media print{#app .topbar,#app .story-title-heading{background:white!important}#app .topbar .wordmark,#app .story-title-heading h1,#app .story-title-heading small{color:var(--story-ink)!important}}

@@ -1,0 +1,280 @@
+{
+  "date": "2026-12-08",
+  "scope": "exploring-caves",
+  "revision": 2,
+  "levels": [
+    "E",
+    "F",
+    "G",
+    "H",
+    "I",
+    "L",
+    "M",
+    "N",
+    "P",
+    "R"
+  ],
+  "problem": "Mia’s helmet lamp goes out as her boot slips at a wet step. She holds the rail and cannot go on without a working light of her own.",
+  "solution": "Ben finds the spare lamp in his bag and gives it to Mia. Joe checks the beam and helps her pass the wet step using its dry part and the rail.",
+  "readingProgression": {
+    "metrics": {
+      "E": {
+        "words": 188,
+        "pages": 4,
+        "meanSentenceWords": 6.71,
+        "longWordTypes": 0
+      },
+      "F": {
+        "words": 260,
+        "pages": 4,
+        "meanSentenceWords": 6.67,
+        "longWordTypes": 0
+      },
+      "G": {
+        "words": 323,
+        "pages": 4,
+        "meanSentenceWords": 7.51,
+        "longWordTypes": 0
+      },
+      "H": {
+        "words": 374,
+        "pages": 4,
+        "meanSentenceWords": 7.96,
+        "longWordTypes": 0
+      },
+      "I": {
+        "words": 424,
+        "pages": 4,
+        "meanSentenceWords": 8.65,
+        "longWordTypes": 1
+      },
+      "L": {
+        "words": 493,
+        "pages": 8,
+        "meanSentenceWords": 10.72,
+        "longWordTypes": 1
+      },
+      "M": {
+        "words": 638,
+        "pages": 8,
+        "meanSentenceWords": 11,
+        "longWordTypes": 5
+      },
+      "N": {
+        "words": 743,
+        "pages": 8,
+        "meanSentenceWords": 11.26,
+        "longWordTypes": 12
+      },
+      "P": {
+        "words": 835,
+        "pages": 10,
+        "meanSentenceWords": 12.1,
+        "longWordTypes": 7
+      },
+      "R": {
+        "words": 905,
+        "pages": 12,
+        "meanSentenceWords": 13.12,
+        "longWordTypes": 36
+      }
+    },
+    "reviewed": [
+      "vocabulary",
+      "sentence structure",
+      "connected causes",
+      "character perspective and motive",
+      "inference and evaluation of evidence",
+      "picture support"
+    ],
+    "labels": "Editorial letter-level assignments"
+  },
+  "content": {
+    "levels": 10,
+    "newMainQuestions": 146,
+    "recordings": 105,
+    "problemAndSolutionPresent": true,
+    "allStoryQuestionEvidencePresent": true,
+    "possessiveAudio": "UTF-8 input plus explicit IPA phonemes for Mia’s, Ben’s and Joe’s",
+    "errors": []
+  },
+  "layouts": {
+    "checks": 347,
+    "viewports": [
+      [
+        1385,
+        727
+      ],
+      [
+        1024,
+        768
+      ],
+      [
+        768,
+        1024
+      ]
+    ],
+    "deviceScale": 1.25,
+    "actual259TeacherAudit": true,
+    "completeCurrentTextAndChoicesVisible": true
+  },
+  "pictures": {
+    "decodedMainQuestionPictures": 51,
+    "allEarlyStoryCheckPicturesDecoded": true,
+    "file": "exploring-caves/assets/illustrations/scenes-v2.png",
+    "tool": "built-in image_gen",
+    "endingCorrection": {
+      "width": 1983,
+      "height": 793,
+      "region": {
+        "x": 1590,
+        "y": 400,
+        "width": 389,
+        "height": 389
+      },
+      "changedPixels": 151313,
+      "outsideChangedPixels": 0,
+      "modifiedEmbeddedArt": [
+        "content.js",
+        "report-art.js",
+        "report-picture-art.js"
+      ],
+      "endingSource": "exploring-caves/assets/illustrations/ending-daylight-v3.png",
+      "atlasSha256": "605cf81c2cdd7ef1a1457227fb3e01b19bbe694528eaac172f472d7b34d43d32",
+      "tool": "built-in image_gen",
+      "pdf": {
+        "masterPages": 380,
+        "linkedContentsEntries": 86,
+        "levels": 10,
+        "endings": [
+          {
+            "level": "E",
+            "page": 37,
+            "image": "work\\caves-dec8\\ending-fix\\pdf-ending-E.png"
+          },
+          {
+            "level": "R",
+            "page": 375,
+            "image": "work\\caves-dec8\\ending-fix\\pdf-ending-R.png"
+          }
+        ],
+        "vocabularyBeforeAfterKeyPages": 5,
+        "errors": []
+      },
+      "visualReview": "Mia has no headlamp or headband, and carries the yellow spare flashlight in daylight. The other nine atlas panels are pixel-identical."
+    }
+  },
+  "navigation": {
+    "levels": 10,
+    "actualSaveTransitions": 390,
+    "readyLocksAnimate": true,
+    "reloadAndFinalCompletionVerified": true,
+    "fixtures": "Exhaustive save tests seed response and full-listen receipts; the separate Level E playback check uses completed audio playback events.",
+    "actualKeyboardControls": [
+      {
+        "level": "E",
+        "visibleDropdowns": 4,
+        "keyboardSaveAdvances": true,
+        "incorrectAnswerIsSavedAndScoredWithoutTrappingStudent": true,
+        "reloadPreservesSelectedValue": true
+      },
+      {
+        "level": "H",
+        "visibleDropdowns": 5,
+        "keyboardSaveAdvances": true,
+        "incorrectAnswerIsSavedAndScoredWithoutTrappingStudent": true,
+        "reloadPreservesSelectedValue": true
+      },
+      {
+        "level": "R",
+        "visibleDropdowns": 2,
+        "keyboardSaveAdvances": true,
+        "incorrectAnswerIsSavedAndScoredWithoutTrappingStudent": true,
+        "reloadPreservesSelectedValue": true
+      }
+    ]
+  },
+  "audio": {
+    "recordings": 105,
+    "encoding": "UTF-8",
+    "possessives": "Explicit IPA phonemes; punctuation is not named",
+    "realPlayback": {
+      "slug": "exploring-caves",
+      "level": "E",
+      "studentTurnsPages": true,
+      "noAutomaticPageAdvance": true,
+      "turnWhilePlayingStopsOldAudio": true,
+      "partialPlayDoesNotCount": true,
+      "completedPagesRetained": true,
+      "selectedPageSurvivesReload": true,
+      "allFourNaturalEndedEvents": true,
+      "testPlaybackRate": 16,
+      "mouse": true,
+      "touch": false,
+      "keyboard": false,
+      "activitiesLockedUntilAllPagesHeard": true,
+      "lockAdvances": true,
+      "reportIncludesFourReceipts": true
+    }
+  },
+  "preservation": {
+    "cases": 24,
+    "earlierPassagesResponsesMarksReportsAndIntroReceiptsPreserved": true
+  },
+  "reports": {
+    "master": {
+      "slug": "exploring-caves",
+      "levels": 10,
+      "pages": 380,
+      "questions": 1449,
+      "contentsEntries": 86,
+      "everyStoryParagraphAndQuestionVerified": true
+    },
+    "native": {
+      "nativeCaptureStoryAndReviewVerified": true,
+      "teacherPossessiveMarkVerified": true,
+      "studentWorkUnchanged": true,
+      "nativePages": 39,
+      "masterPages": 380,
+      "rendered": [
+        {
+          "file": "output\\Six-New-Reading-Stories-Dec4\\assessment-pdfs\\exploring-caves\\exploring-caves-complete-assessment.pdf",
+          "page": 2,
+          "image": "work\\caves-dec8\\pdf-rendered\\contents.png"
+        },
+        {
+          "file": "output\\Six-New-Reading-Stories-Dec4\\assessment-pdfs\\exploring-caves\\exploring-caves-complete-assessment.pdf",
+          "page": 26,
+          "image": "work\\caves-dec8\\pdf-rendered\\E-2.png"
+        },
+        {
+          "file": "output\\Six-New-Reading-Stories-Dec4\\assessment-pdfs\\exploring-caves\\exploring-caves-complete-assessment.pdf",
+          "page": 32,
+          "image": "work\\caves-dec8\\pdf-rendered\\E-3.png"
+        },
+        {
+          "file": "output\\Six-New-Reading-Stories-Dec4\\assessment-pdfs\\exploring-caves\\exploring-caves-complete-assessment.pdf",
+          "page": 359,
+          "image": "work\\caves-dec8\\pdf-rendered\\R-4.png"
+        },
+        {
+          "file": "output\\Six-New-Reading-Stories-Dec4\\assessment-pdfs\\exploring-caves\\exploring-caves-complete-assessment.pdf",
+          "page": 365,
+          "image": "work\\caves-dec8\\pdf-rendered\\R-7.png"
+        },
+        {
+          "file": "work\\caves-dec8\\cave-E-capture.pdf",
+          "page": 39,
+          "image": "work\\caves-dec8\\pdf-rendered\\teacher-word-mark.png"
+        }
+      ],
+      "errors": []
+    }
+  },
+  "otherStories": {
+    "count": 11,
+    "unchangedFilesVerified": 2167
+  },
+  "publication": "local-only",
+  "errors": []
+}

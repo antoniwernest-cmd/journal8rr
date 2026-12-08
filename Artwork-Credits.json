@@ -1,0 +1,15 @@
+{
+  "exploringCavesRevision": {
+    "date": "2026-12-08",
+    "tool": "built-in image_gen",
+    "reference": "exploring-caves/assets/illustrations/scenes.png",
+    "file": "exploring-caves/assets/illustrations/scenes-v2.png",
+    "description": "Ten revised panels: Mia’s lamp fails at a wet step; Ben finds a spare; Joe stays beside Mia. Old artwork remains available to earlier attempts."
+  },
+  "exploringCavesEndingRevision": {
+    "date": "2026-12-08",
+    "file": "exploring-caves/assets/illustrations/ending-daylight-v3.png",
+    "tool": "built-in image_gen",
+    "description": "Mia is outside with bare hair and the yellow spare light. Only the final atlas cell changed."
+  }
+}

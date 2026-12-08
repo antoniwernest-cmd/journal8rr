@@ -1,0 +1,6 @@
+#app .illustrated-questions .tick-options,#app .illustrated-questions .tick-option{box-sizing:border-box!important;min-width:0!important}
+#app .illustrated-questions .tick-option{max-width:100%!important;flex:0 0 auto!important}
+#app .illustrated-questions .tick-option span{min-width:0!important;white-space:normal!important;line-height:1.35!important}
+#app .compact-question-choices .tick-option{min-height:34px!important;padding:4px 7px!important;font-size:18px!important}
+#app .question-stacked .tick-options{max-width:100%!important;width:100%!important}
+#app .illustrated-questions .tick-question{min-height:min(200px,100%)!important}

@@ -1,0 +1,89 @@
+/* Reserve the viewport for reading and pictures, with all activity buttons still visible. */
+#app .large-art-mode .topbar{min-height:0!important;gap:6px!important;padding:4px 8px!important}
+#app .large-art-mode .wordmark{font-size:clamp(22px,2.1vw,30px)!important;line-height:1.1!important}
+#app .large-art-mode .wordmark small{font-size:10px!important;line-height:1.1!important}
+#app .large-art-mode .top-info{gap:5px!important}
+#app .large-art-mode .top-info button,#app .large-art-mode .top-info .badge{min-height:34px!important;padding:5px 8px!important;font-size:14px!important;line-height:1.2!important}
+#app .large-art-mode .capture-progress-pdf{min-height:36px!important;padding:7px 12px!important;font-size:15px!important}
+#app .large-art-mode .test-tools{gap:5px!important;margin:0!important;padding:0!important}
+#app .large-art-mode .test-tools button{min-height:36px!important;padding:5px 8px!important;font-size:clamp(12px,1vw,16px)!important;line-height:1.15!important}
+#app .large-art-mode .test-tools .section-tab-status{font-size:11px!important;line-height:1.05!important}
+#app .large-art-mode .test-tools button[aria-pressed="true"]:not(:has(.tab-complete)){background:var(--story-main)!important;border-color:var(--story-main)!important;color:white!important}
+#app .large-art-mode .comprehension-card{display:grid!important;grid-template-columns:minmax(0,1fr)!important;grid-template-rows:minmax(0,1fr)!important;gap:0!important;min-height:0!important;padding:10px 12px!important;position:relative}
+#app .large-art-mode .comprehension-card>h2{position:absolute!important;width:1px!important;height:1px!important;overflow:hidden!important;clip-path:inset(50%)!important;white-space:nowrap!important}
+#app .large-art-mode .comprehension-card>.question-page-tools{position:absolute;right:12px;top:10px;z-index:3;min-width:0!important;width:max-content!important;margin:0!important;padding:0!important;gap:4px!important}
+#app .large-art-mode .question-page-tools>[data-question-step],#app .large-art-mode .question-page-buttons>span{display:none!important}
+#app .large-art-mode .question-page-buttons{gap:5px!important}
+#app .large-art-mode .question-page-buttons button{min-width:36px!important;min-height:36px!important;padding:4px 7px!important;font-size:20px!important;line-height:1.15!important}
+#app .large-art-mode .comprehension-card>.tick-questions{grid-column:1;grid-row:1;grid-template-rows:minmax(0,1fr)!important;min-height:0!important}
+#app .large-art-mode .comprehension-card .tick-question:not([data-large-current]){display:none!important}
+#app .large-art-mode .comprehension-card>.section-save,#app .large-art-mode .comprehension-card>p{display:none!important}
+#app .large-art-mode .tick-question:not([hidden]){display:flex!important;flex-direction:column!important;min-height:0!important;height:100%!important;margin:0!important;padding:0!important;gap:6px!important}
+#app .large-art-mode .tick-question legend{flex:0 0 auto;line-height:1.4!important;margin:0!important;padding:0!important;min-height:44px!important}
+#app .large-art-mode .tick-question-body{flex:1 1 auto;min-height:0!important}
+#app .large-art-mode .nine-picture-card .picture-pad{min-width:80px!important;padding:5px 10px!important;min-height:44px!important;max-height:none!important;font-size:clamp(17px,1.65vw,25px)!important;line-height:1.35!important}
+#app .large-art-mode .nine-picture-card .picture-pad>span{font:inherit!important;line-height:inherit!important;padding:0!important;min-height:0!important}
+@media(max-width:1500px){
+ #app .large-art-mode .topbar{display:grid!important;grid-template-columns:minmax(0,1fr) auto!important;grid-template-rows:auto auto!important}
+ #app .large-art-mode .title-and-capture{display:contents!important}
+ #app .large-art-mode .topbar .wordmark{grid-column:1;grid-row:1}
+ #app .large-art-mode .topbar .capture-progress-pdf{grid-column:2;grid-row:1;justify-self:end}
+ #app .large-art-mode .topbar .top-info{grid-column:1/-1;grid-row:2;justify-content:flex-end!important}
+}
+@media(orientation:portrait){#app .large-art-mode .top-info{justify-content:flex-start!important}#app .large-art-mode .question-page-buttons button{min-width:32px!important;min-height:34px!important;font-size:18px!important}#app .large-art-mode .comprehension-card{padding:8px!important}}
+
+/* Chromebook browser chrome and display scaling leave less height than the screen resolution. */
+#app .large-art-mode .reading-card .independent-story{min-height:0!important;flex:1 1 0!important;line-height:1.35!important}
+#app .large-art-mode .reading-card .inline-story-picture{display:none!important}
+#app .large-art-mode .compact-story-lines>p{display:inline!important}
+#app .large-art-mode .compact-story-lines>p::after{content:' '}
+#app .large-art-mode .word-count-divider{display:none}
+@media(max-height:650px){
+ #app .large-art-mode .topbar{padding:3px 7px!important;gap:3px!important}
+ #app .large-art-mode .wordmark{font-size:clamp(20px,2vw,26px)!important}
+ #app .large-art-mode .top-info{gap:4px!important;flex-wrap:nowrap!important}
+ #app .large-art-mode .top-info button,#app .large-art-mode .top-info .badge{min-height:28px!important;padding:3px 5px!important;font-size:12px!important;white-space:nowrap!important}
+ #app .large-art-mode .top-info .audit-page-buttons{gap:3px!important;flex-wrap:nowrap!important}
+ #app .large-art-mode .top-info .audit-page-buttons button{min-width:26px!important}
+ #app .large-art-mode .top-info .audit-controls{gap:4px!important;flex-wrap:nowrap!important}
+ #app .large-art-mode .top-info #textSizeTools{min-height:30px!important;padding:2px!important;gap:2px!important}
+ #app .large-art-mode .test-tools{gap:4px!important}
+ #app .large-art-mode .test-tools button{min-height:30px!important;padding:4px 6px!important;font-size:12px!important}
+ #app .large-art-mode .reading-card,#app .large-art-mode .comprehension-card{padding:8px!important}
+ #app .test-shell.large-art-mode .reading-card .test-card-head{margin:0 0 5px!important;gap:6px!important;flex:0 0 auto!important}
+ #app .test-shell.large-art-mode .reading-card .test-card-head h1{font-size:clamp(18px,1.8vw,23px)!important;line-height:1.2!important}
+ #app .test-shell.large-art-mode .reading-card .test-word-count{font-size:10px!important;padding:5px 7px!important;line-height:1.2!important}
+ #app .large-art-mode .question-page-tools{right:8px!important;top:8px!important}
+ #app .large-art-mode .question-page-buttons button{min-width:28px!important;min-height:30px!important;padding:3px 5px!important;font-size:17px!important}
+ #app .large-art-mode .tick-question legend{line-height:1.55!important}
+ #app .large-art-mode .question-headphone{min-width:32px!important;min-height:30px!important;padding:3px!important;vertical-align:middle!important}
+}
+@media(max-height:540px){
+ #app .test-shell.large-art-mode .reading-card .test-word-count{white-space:nowrap!important;line-height:1.1!important;width:max-content!important;max-width:none!important;flex:0 0 auto!important}
+ #app .test-shell.large-art-mode .reading-card .test-word-count br{display:none!important}
+ #app .large-art-mode .word-count-divider{display:inline}
+}
+/* Higher-level matching uses its complete picture page too; existing word-part answers remain intact. */
+#app .advanced-picture-mode .test-workspace{grid-template-columns:minmax(0,1fr)!important;grid-template-rows:minmax(0,1fr)!important}
+#app .advanced-picture-mode .test-workspace>.test-card:not(.advanced-picture-card){display:none!important}
+#app .advanced-picture-mode .advanced-picture-card{display:grid!important;grid-column:1/-1!important;grid-row:1!important;grid-template-columns:minmax(0,1fr) minmax(0,1fr)!important;grid-template-rows:auto auto minmax(0,1fr) auto!important;gap:4px!important;padding:8px!important;min-height:0!important}
+#app .advanced-picture-card>h2{grid-column:1!important;grid-row:1!important;font-size:clamp(18px,1.8vw,24px)!important;margin:0!important;line-height:1.2!important}
+#app .advanced-picture-card>p:first-of-type{grid-column:1!important;grid-row:2!important;font-size:14px!important;line-height:1.3!important;margin:0!important}
+#app .advanced-picture-card>.picture-word-bank{grid-column:2!important;grid-row:1/3!important;display:flex!important;flex-wrap:wrap!important;justify-content:center!important;gap:5px!important;padding:0!important;margin:0!important}
+#app .advanced-picture-card .picture-word{width:max-content!important;min-width:34px!important;min-height:34px!important;font-size:clamp(18px,1.7vw,25px)!important;padding:4px 8px!important;line-height:1.2!important}
+#app .advanced-picture-card>.picture-pairs{grid-column:1/-1!important;grid-row:3!important;display:grid!important;min-height:0!important;gap:6px!important;margin:0!important}
+#app .advanced-picture-card .picture-pair{display:grid!important;grid-template-columns:minmax(0,1fr)!important;grid-template-rows:minmax(0,1fr) auto!important;gap:4px!important;min-height:0!important;padding:3px!important;overflow:hidden!important}
+#app .advanced-picture-card .picture-pair>.vocabulary-picture{display:block!important;width:100%!important;height:100%!important;min-height:0!important;max-height:none!important;max-width:none!important;object-fit:contain!important}
+#app .advanced-picture-card .joined-word-pad{display:flex!important;align-items:center!important;justify-content:center!important;gap:5px!important;min-height:44px!important;padding:3px!important}
+#app .advanced-picture-card .picture-part-pad{flex:0 0 auto!important;min-width:48px!important;width:max-content!important;min-height:36px!important;font-size:22px!important;padding:3px 8px!important;line-height:1.2!important}
+#app .advanced-picture-card .picture-part-pad>span{font-size:14px!important}
+#app .advanced-picture-card>.picture-help{grid-column:1/-1!important;grid-row:4!important;margin:0!important;font-size:12px!important;line-height:1.3!important}
+#app .advanced-picture-card>.section-save,#app .advanced-picture-card>.activity-item-pager{display:none!important}
+
+/* Short Chromebook screens: keep all activity links in two compact rows. */
+@media(max-height:540px){
+ #app .large-art-mode .wordmark small{display:none!important}
+ #app .large-art-mode .wordmark{font-size:20px!important}
+ #app .large-art-mode .test-tools{gap:3px!important}
+ #app .large-art-mode .test-tools button{min-height:28px!important;padding:3px 5px!important;font-size:11px!important}
+}

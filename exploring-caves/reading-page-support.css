@@ -1,0 +1,12 @@
+.adaptive-passage-art{display:flex!important;align-items:center!important;justify-content:center!important;min-height:0!important;max-width:100%;margin:5px 0 0!important;padding:0!important;overflow:hidden;flex:none}
+.adaptive-passage-art img.adaptive-passage-image{display:block!important;object-fit:contain!important;border-radius:10px;flex:0 1 auto;pointer-events:none}
+@media(max-height:540px){
+ #app .review-card .extra-heading{display:flex!important;align-items:center!important;gap:8px!important;flex-wrap:nowrap!important}
+ #app .review-card .extra-heading h2{font-size:19px!important;line-height:1.1!important;margin:0!important}
+ #app .review-card .extra-heading p{font-size:12px!important;line-height:1.15!important;margin:2px 0 0!important}
+ #app .review-card .review-grid{gap:2px!important;grid-template-rows:repeat(5,auto)!important}
+ #app .review-card .review-item{padding:1px 3px 3px!important;gap:2px 5px!important}
+ #app .review-card .review-item .review-stem{min-height:28px!important;line-height:1.2!important;padding:0!important}
+ #app .review-card .review-item .question-headphone{min-width:28px!important;min-height:28px!important;width:28px!important;height:28px!important;padding:2px!important;font-size:16px!important;line-height:1!important;overflow:hidden}
+ #app .review-card .review-options button{min-height:28px!important;font-size:15px!important;padding:2px 6px!important}
+}

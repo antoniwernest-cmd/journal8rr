@@ -1,0 +1,45 @@
+[
+  {
+    "slug": "exploring-caves",
+    "kind": "scenes",
+    "prompt": "Use case: illustration-story. Original warm Pixar-style polished 3D animated family-film illustration. Clear large subjects, tactile materials, soft light, no letters, words, numbers, labels, panel borders or watermark. Consistent cast: Mia, a young medium-brown-skinned girl with curly black hair in a high puff and a yellow jacket; Ben, a young light-medium-skinned boy with curly brown hair and a blue jacket; Joe, a friendly adult male guide with short brown hair, glasses and a green jacket. Age-appropriate supervised activities, attentive adults. Exact 5-column by 2-row atlas of TEN equal square complete panels, read left to right then second row. Story: Exploring Caves. Each cell has its own complete scene; do not merge cells. 1) Mia, Ben and Joe meet at a staffed cave visitor centre on a bright Saturday, Joe is their trained cave guide; 2) Joe helps the children fit helmets and headlamps beside the cave entrance; 3) They enter on a broad marked visitor path with a handrail and Joe leading; 4) Mia notices a water drop hanging from the rock ceiling while staying on the path; 5) Ben’s helmet lamp dims and he raises his hand; the group stops together on the safe path; 6) Joe checks Ben’s lamp while Mia waits beside the handrail; 7) Joe replaces the dim lamp with a working spare and checks its light; 8) The group continue together on the broad marked visitor path, lamps shining; 9) They pause quietly at a viewing rail to look at rock shapes and a distant small bat, without touching; 10) They emerge into daylight together and talk about the safe stop that let them finish the visit. All protective clothing must be appropriate and consistent in every activity scene. No decorative text.",
+    "method": "Built-in image_gen tool",
+    "deployment": "exploring-caves/assets/illustrations/scenes.png",
+    "supersededBy": "scenes-v2.png"
+  },
+  {
+    "slug": "exploring-caves",
+    "kind": "objects",
+    "prompt": "Use case: scientific-educational. Original warm Pixar-style polished 3D animated family-film illustration. Clear large subjects, tactile materials, soft light, no letters, words, numbers, labels, panel borders or watermark. Exact 4-column by 4-row atlas of SIXTEEN equal square cells on an ivory background, each object centred and isolated, whole and clearly identifiable, generous margins. Objects for reading instruction in Exploring Caves. Read left to right then next row: 1) grey cave rock; 2) yellow portable lamp shining; 3) one clear water drop; 4) small brown bat with folded wings; 5) simple cave visitor map with no writing; 6) tan backpack; 7) single stone step; 8) dark cave entrance with light outside; 9) clear gap between two rocks; 10) blue caving helmet with headlamp; 11) coiled safety rope; 12) blue walking boot; 13) short safety handrail; 14) closed visitor gate; 15) small yellow flashlight; 16) blue puddle of water. Only the requested object in each cell, no extra props unless specified, no typography.",
+    "method": "Built-in image_gen tool",
+    "deployment": "exploring-caves/assets/illustrations/objects.png"
+  },
+  {
+    "slug": "exploring-caves",
+    "kind": "compounds",
+    "prompt": "Use case: scientific-educational. Original warm Pixar-style polished 3D animated family-film illustration. Clear large subjects, tactile materials, soft light, no letters, words, numbers, labels, panel borders or watermark. Exact 3-column by 3-row atlas of NINE equal square complete illustrations with ivory backgrounds. One large unambiguous illustration for each compound word. Read left to right then next row: 1) flashlight; 2) headlamp; 3) backpack; 4) raincoat; 5) notebook; 6) limestone; 7) footprint; 8) waterfall; 9) daylight (bright daytime light outside a doorway). Do not split an individual compound illustration into two separate objects.",
+    "method": "Built-in image_gen tool",
+    "deployment": "exploring-caves/assets/illustrations/compounds.png"
+  },
+  {
+    "slug": "exploring-caves",
+    "kind": "diagram",
+    "prompt": "Use case: scientific-educational. Original warm Pixar-style polished 3D animated family-film illustration. Clear large subjects, tactile materials, soft light, no letters, words, numbers, labels, panel borders or watermark. One wide landscape 16:9 illustration for a child to label. A broad safe cave visitor walkway with rock walls and a low handrail. Equipment neatly displayed on a bench: a yellow lamp, blue headlamp helmet, coiled rope, blue walking boot. One large rock clearly visible. Six separate identifiable targets: rock, lamp, helmet, rope, boot, rail. No people, labels or text. Entire scene in frame, each of the six named targets large and unobscured, use the available space. A clean inviting educational 3D scene.",
+    "method": "Built-in image_gen tool",
+    "deployment": "exploring-caves/assets/illustrations/diagram.png"
+  },
+  {
+    "slug": "exploring-caves",
+    "kind": "scenes-v2",
+    "tool": "built-in image_gen",
+    "file": "exploring-caves/assets/illustrations/scenes-v2.png",
+    "prompt": "Edit the existing 10-panel cave story atlas. Preserve the same yellow-jacketed Mia, blue-jacketed Ben and green-jacketed adult guide Joe, in the same warm polished 3D illustration style. Exactly five columns and two rows. No text. All three lights work when they enter. Mia’s headlamp goes completely out as her boot slips at a wet visitor step; she grips the rail and stops without falling. Ben and Joe’s headlamps remain on. Joe stays beside Mia while Ben finds a yellow handheld spare flashlight in his own bag. Ben gives it to Mia, Joe checks its beam, and Mia lights her dry foothold while holding the rail. They continue together and finish in daylight. Ten scenes in order: meeting, packing spare in Ben’s bag, walking in, seeing the wet step, Mia’s light failing/slipping, Ben finding spare, giving/checking spare, passing step carefully, observing rock shapes, thanking Ben outside. Maintain matching characters and safe visitor path with rail."
+  },
+  {
+    "slug": "exploring-caves",
+    "kind": "ending-daylight-v3",
+    "tool": "built-in image_gen",
+    "file": "exploring-caves/assets/illustrations/ending-daylight-v3.png",
+    "prompt": "Precise object edit of the atlas bottom-right daylight ending. Remove Mia’s failed headlamp and its band; leave her curly hair bare. Show Mia holding the same yellow spare flashlight, switched off in daylight. Preserve Ben, Joe, clothes, cave entrance and 3D story style. Return one square scene. Generated with built-in image_gen, then inserted into the ending cell without changing the other nine panels."
+  }
+]

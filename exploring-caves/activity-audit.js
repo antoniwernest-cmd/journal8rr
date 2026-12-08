@@ -1,0 +1,20 @@
+/* Keep an earlier attempt's passages and records; improve equivalent practice prompts in place. */
+(()=>{
+ const previous=window.ACTIVITY_AUDIT_PREVIOUS,updated=window.ACTIVITY_AUDIT_INTRO;
+ function migrate(s){if(!s||s.activityAuditVersion)return s;if(['Teacher-copy','Teacher-Audit'].includes(s.sid)){s.activityAuditVersion=1;return s;}
+  const earlier=s.coherenceBook==='earlier'?window.COHERENCE_LEGACY:previous;
+  s.storyBookSnapshot||=structuredClone(earlier.books[s.level]);s.storyBookSnapshot.grade='Reading level '+s.level;
+  s.extraTasks||={};for(let p=0;p<s.storyBookSnapshot.sections.length;p++)s.extraTasks[p]||=structuredClone(earlier.extra[s.level][p]);
+  if(!s.done){const defs=updated[s.level];if(defs){const tasks=s.extraTasks[0],a=s.answers?.[0]||{},rows=[];for(const group of ['listenSentences','readSentences','listenFill','listenFillNext',...(s.level==='E'?['scenes']:[])]){const old=tasks[group],next=defs[group];if(!old||!next)continue;if(JSON.stringify(old.items)!==JSON.stringify(next.items)){for(const[i,q]of old.items.entries()){const key=old.prefix+i,response=q.choices?.[Number(a[key])]??a[key]??'';rows.push({section:1,item:key,prompt:q.prompt||q.text,options:q.choices||[],response,correct:q.word||q.choices?.[q.answer]||'',picture:q.picture});}const replacement=structuredClone(next);if(old.legacyAcceptedWords)replacement.legacyAcceptedWords=old.legacyAcceptedWords;tasks[group]=replacement;}}if(rows.length){s.contentRevisions||=[];s.contentRevisions.push({at:new Date().toISOString(),reason:'Clearer picture clues and shorter practice captions. Earlier responses retained.',rows});}}
+  }s.activityAuditVersion=1;return s;
+ }
+ const read=readStoredAttempt;readStoredAttempt=function(...args){return migrate(read.apply(this,args));};
+ const merge=mergeSavedResponses;mergeSavedResponses=function(a,b){migrate(a);migrate(b);merge(a,b);a.storyBookSnapshot||=b.storyBookSnapshot;a.activityAuditVersion=1;};
+ const oldRender=render;render=function(...args){migrate(state);return oldRender.apply(this,args);};
+ const oldCard=listenFillCard;listenFillCard=function(group='listenFill'){const template=document.createElement('template');template.innerHTML=oldCard(group);const task=extraTasksAt()[group];template.content.querySelector('.listen-fill-card').classList.add('picture-clue-gaps');template.content.querySelectorAll('.listen-fill-audio').forEach((button,i)=>{const q=task.items[i];button.innerHTML=pictureSVG(q.picture,q.picture.index,'Picture clue for sentence '+(i+1),'gap-clue')+'<span class="gap-headphones" aria-hidden="true">🎧</span>'+(introHeard(group,i)?'<small>✓</small>':'');});return template.innerHTML;};
+ function fitClueText(){for(const row of document.querySelectorAll('.picture-clue-gaps .listen-fill-row')){const text=row.querySelector('.listen-fill-sentence');let font=parseFloat(getComputedStyle(text).fontSize);text.style.setProperty('white-space','nowrap','important');text.style.setProperty('line-height','1.4','important');while(text.scrollWidth>text.clientWidth+1&&font>18){font-=.5;text.style.setProperty('font-size',font+'px','important');}if(text.scrollWidth>text.clientWidth+1)text.style.setProperty('white-space','normal','important');const r=row.getBoundingClientRect();while((text.getBoundingClientRect().height>r.height-3)&&font>18){font-=.5;text.style.setProperty('font-size',font+'px','important');}}}
+ const renderBeforeClueFit=render;render=function(...args){const result=renderBeforeClueFit.apply(this,args);fitClueText();return result;};window.addEventListener('resize',()=>requestAnimationFrame(fitClueText));
+ const tasksBeforeGamePicture=extraTasksAt;extraTasksAt=function(...args){const tasks=tasksBeforeGamePicture.apply(this,args);if(assessmentSlug==='visiting-the-trading-card-show'&&tasks.contentWords?.items[0]?.word==='dragon')tasks.contentWords.items[0].picture={atlas:'assets/illustrations/objects-game-v2.png',columns:4,rows:4,index:10,padding:-1};return tasks;};
+ window.migrateActivityAudit=migrate;if(state)render();
+})();
+

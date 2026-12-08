@@ -1,0 +1,4 @@
+#app .activity-back-button{min-height:38px;padding:7px 10px;border:1.5px solid #91ad88;border-radius:9px;background:#f8fcf1;color:#315647;font:700 13px/1.4 Andika;box-shadow:none;white-space:nowrap}
+#app .activity-back-button[hidden]{display:none!important}
+#app .has-activity-route #answerStatus{line-height:1.4}
+@media(max-width:1050px){#app .test-page-foot.has-activity-route{flex-wrap:wrap;gap:5px}#app .has-activity-route #answerStatus{flex:0 0 100%;font-size:11px}#app .has-activity-route .test-page-actions{margin-left:auto;gap:5px}#app .has-activity-route .test-page-actions button{min-height:36px;font-size:12px;padding:6px 9px}}

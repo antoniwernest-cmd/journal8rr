@@ -1,0 +1,150 @@
+{
+  "date": "2026-12-08",
+  "story": "exploring-caves",
+  "levels": 10,
+  "staticLinksChecked": 163,
+  "checks": {
+    "levels": 10,
+    "actualLockSaveTransitions": 390,
+    "fixtureResponsesAndFullListenReceipts": true,
+    "screenLayouts": 347,
+    "layoutErrors": 0,
+    "preservedEarlierAttemptsAndReports": 24,
+    "wholeStoryNaturalEndedPlayback": [
+      {
+        "slug": "exploring-caves",
+        "level": "E",
+        "studentTurnsPages": true,
+        "noAutomaticPageAdvance": true,
+        "turnWhilePlayingStopsOldAudio": true,
+        "partialPlayDoesNotCount": true,
+        "completedPagesRetained": true,
+        "selectedPageSurvivesReload": true,
+        "allFourNaturalEndedEvents": true,
+        "testPlaybackRate": 16,
+        "mouse": true,
+        "touch": false,
+        "keyboard": false,
+        "activitiesLockedUntilAllPagesHeard": true,
+        "lockAdvances": true,
+        "reportIncludesFourReceipts": true
+      },
+      {
+        "slug": "exploring-caves",
+        "level": "E",
+        "singleLineMoves": true,
+        "noAnswerOrTeacherMarkChanges": true,
+        "highlightSurvivesReloadAndResize": true
+      }
+    ],
+    "compressedNamesAndWordCounts": {
+      "played": [
+        {
+          "group": "characters",
+          "index": 0,
+          "fullPlays": 1,
+          "compressedURL": "assets/audio/characters/mia-2ec74ed81a2c.mp3"
+        },
+        {
+          "group": "characters",
+          "index": 1,
+          "fullPlays": 1,
+          "compressedURL": "assets/audio/characters/ben-5a2724af26cf.mp3"
+        },
+        {
+          "group": "characters",
+          "index": 2,
+          "fullPlays": 1,
+          "compressedURL": "assets/audio/characters/joe-7627c6df9ba2.mp3"
+        },
+        {
+          "group": "glossary",
+          "index": 0,
+          "fullPlays": 2,
+          "compressedURL": "assets/audio/words/rock-a47aa73736fe.mp3"
+        }
+      ],
+      "naturalEndedEvents": true,
+      "reloadPreservesCounts": true,
+      "errors": []
+    },
+    "nativePdfFullTextReviewAndTeacherWordMarkVerified": true,
+    "nativePdfPreservesStudentState": true,
+    "storyQuestionsAnswersAndLevelDataDeepEqual": true
+  },
+  "performance": {
+    "conditions": {
+      "cpuSlowdown": 4,
+      "downloadBytesPerSecond": 1000000,
+      "latencyMs": 40,
+      "coldCache": true
+    },
+    "before": {
+      "coverMs": 31443,
+      "pageTurnMs": [
+        1433,
+        1335,
+        1349
+      ],
+      "wireBytes": 22888038,
+      "metrics": [
+        {
+          "name": "LayoutDuration",
+          "value": 2.421948
+        },
+        {
+          "name": "RecalcStyleDuration",
+          "value": 1.598697
+        },
+        {
+          "name": "ScriptDuration",
+          "value": 14.001431
+        },
+        {
+          "name": "TaskDuration",
+          "value": 22.764193
+        },
+        {
+          "name": "JSHeapUsedSize",
+          "value": 287553848
+        }
+      ]
+    },
+    "after": {
+      "coverMs": 5179,
+      "pageTurnMs": [
+        554,
+        947,
+        687
+      ],
+      "wireBytes": 1735757,
+      "metrics": [
+        {
+          "name": "LayoutDuration",
+          "value": 0.761836
+        },
+        {
+          "name": "RecalcStyleDuration",
+          "value": 0.479627
+        },
+        {
+          "name": "ScriptDuration",
+          "value": 1.258986
+        },
+        {
+          "name": "TaskDuration",
+          "value": 3.686728
+        },
+        {
+          "name": "JSHeapUsedSize",
+          "value": 16515260
+        }
+      ]
+    },
+    "coverTimeReductionPercent": 83.5,
+    "transferReductionPercent": 92.4,
+    "note": "Before and after packages were served locally with the same gzip, bandwidth, latency, cold-cache and CPU settings. The live deployment remains unchanged until the updated folder is uploaded."
+  },
+  "publication": "local-only",
+  "errors": []
+}

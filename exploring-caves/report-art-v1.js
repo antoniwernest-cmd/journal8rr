@@ -1,0 +1,1 @@
+/* Legacy export artwork remains available in the shared lazy report-art.js resource. */

@@ -1,0 +1,12 @@
+CAVE STORY - LOADING SPEED FIX
+December 8, 2026
+
+The original package embedded the same large pictures in multiple JavaScript resources and image data URLs. It made the browser download, parse and reconstruct the artwork repeatedly. The app also loaded 69 scripts and 36 stylesheets separately and used uncompressed WAV recordings.
+
+The reader now requests one ordered script package and one stylesheet. Scene pictures and atlases use cached, content-addressed WebP files; fonts use WOFF2. The existing recordings are encoded as MP3 without re-recording or changing the words. PDF-only image data is loaded only when PDF capture is requested. Original source artwork and recordings remain available.
+
+In a matched cold-cache test with a 4x CPU slowdown, 1,000,000 bytes/second download and 40 ms latency, cover readiness improved from 31.4 seconds to 5.2 seconds. Transfer fell from 22.89 MB to 1.74 MB. These are test measurements, not a guarantee for every internet connection.
+
+Upload the entire updated Cave-Story-DEPLOYMENT-FAST folder, including index.html, _headers, exploring-caves, assets and assessment-pdfs. The versioned reader and media filenames prevent old cached files from hiding this update. Nothing has been published by Codex.
+
+Student storage keys, answer IDs and reading requirements are unchanged. Keep the same site address, device/browser, level and picture ID to resume existing work.

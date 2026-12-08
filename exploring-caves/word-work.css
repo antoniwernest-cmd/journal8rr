@@ -1,0 +1,95 @@
+.test-shell.word-work-mode .test-workspace{display:block!important;grid-template-columns:1fr!important;min-height:0}
+.word-work-mode .test-workspace>:not(.word-work-card){display:none!important}
+#app .word-work-card{height:100%;min-height:0;padding:10px 12px!important;display:grid!important;grid-template-columns:minmax(0,1fr)!important;grid-template-rows:auto auto minmax(0,1fr) auto;gap:5px!important;overflow:hidden}
+.word-work-heading,.word-part-bank,.word-work-grid,.word-work-status{grid-column:1/-1;width:100%;max-width:none!important}
+.word-work-mode .test-tools .section-tab-status{display:none!important}
+.word-work-mode .test-tools button:has(.tab-complete)::after{content:' ✓';font-weight:bold}
+.word-work-mode .test-tools button{min-height:36px!important;padding:5px 7px!important}
+.word-work-mode .test-tools .section-tab-title{line-height:1.15!important}
+.word-work-mode .word-work-heading{grid-template-rows:28px 20px!important;margin:0!important}
+.word-work-mode .word-work-heading h2{line-height:1.1!important;margin:0!important}
+.word-work-mode .word-work-heading p{line-height:1.1!important;margin:0!important;font-size:13px!important}
+.word-work-heading{display:grid;grid-template-columns:1fr auto;align-items:center;gap:3px 12px}.word-work-heading h2{font-size:clamp(22px,2.3vw,30px);margin:0}.word-work-heading p{grid-row:2;grid-column:1/-1;margin:0;font-size:15px}.word-work-heading strong{grid-row:1;grid-column:2;font-size:19px;background:#fff1bf;padding:5px 10px;border-radius:10px}
+.word-part-bank{display:grid;grid-template-columns:minmax(0,1fr);gap:5px;padding:3px;background:#f5f2d6;border-radius:10px}
+.word-part-pool{min-width:0;padding:3px 5px 6px;border:1px solid #aabb9b;border-radius:9px;background:#eaf2df;display:grid;grid-template-rows:auto auto;gap:3px;align-content:start}
+.word-part-pool[data-word-pool="1"]{background:#e7eff6;border-color:#a4bbcb}
+.word-part-pool h3{margin:0;text-align:center;font:700 14px/1.15 Andika,sans-serif;color:#294e40}
+.word-part-pool{grid-template-columns:90px minmax(0,1fr);grid-template-rows:auto;align-items:center}
+.word-pool-tiles{display:flex;flex-wrap:wrap;gap:4px;justify-content:center;align-items:center;min-width:0}
+@media(orientation:landscape){.word-part-pool{grid-template-columns:auto minmax(0,1fr);grid-template-rows:auto;align-items:center;gap:5px}.word-part-pool h3{min-width:74px}}
+#app .word-part{padding:4px 9px;min-height:36px;min-width:45px;border:1px solid #a9984f;border-radius:8px;background:#fff0a5;box-shadow:0 3px 0 #b9a553;font:700 clamp(18px,1.8vw,26px) Andika,sans-serif;touch-action:none;line-height:1.15}
+.word-part.placed{background:#ebe5ca;color:#66735d}.word-part.selected{outline:3px solid #c2760e}
+.word-work-grid{min-height:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:repeat(3,minmax(0,1fr));gap:6px}
+.word-work-item{min-height:0;min-width:0;display:grid;grid-template-columns:minmax(0,1fr) minmax(65px,.8fr);align-items:stretch;position:relative;background:#fffdf3;border:1px solid #c4d1b6;border-radius:12px;padding:5px;gap:5px}
+.word-work-mode .word-work-item{padding:3px;gap:3px}
+#app .word-work-item svg.vocabulary-picture{display:block;width:100%;height:100%;min-height:0;max-height:100%;align-self:stretch}
+.word-picture-number{position:absolute;left:5px;top:2px;font-size:13px;font-weight:bold;background:#fffbe9;border-radius:5px;padding:0 4px;z-index:1}
+#app .word-work-headphones{position:absolute;left:23px;top:3px;min-width:32px;min-height:32px;width:32px;height:32px;padding:1px;border-radius:9px;background:#e6f1d8;border:1px solid #9cb087;box-shadow:0 3px 0 #93a184;font-size:22px;z-index:2}
+.word-work-headphones.is-playing{background:#ffd88b;animation:wordHeadphonePulse 1s ease-in-out infinite}
+.word-work-pads{display:grid;grid-template-rows:repeat(2,minmax(0,1fr));gap:4px;min-height:0}
+#app .word-pad{min-height:0;min-width:0;padding:2px 4px;font:700 var(--word-pad-size,20px) Andika,sans-serif;line-height:1.02;border:2px dashed #b7750e;border-radius:9px;background:#ffe1a6;touch-action:none;overflow-wrap:anywhere}
+#app .word-pad.filled{background:#2b6095;color:white;border-style:solid;border-color:#244f7c}.word-pad.piece-drop-ready{background:#ffbf53!important;outline:3px solid #ce6a04}
+.word-work-status{margin:0;font-size:13px;line-height:1.2}.word-work-card>.section-save{display:none!important}
+@media(max-height:650px){#app .word-work-card{padding:7px 9px;gap:3px}.word-work-heading h2{font-size:22px}.word-work-heading p{font-size:13px}.word-work-heading strong{font-size:16px;padding:3px 7px}#app .word-part{min-height:30px;padding:3px 7px;font-size:21px}.word-work-grid{gap:4px}.word-work-item{padding:3px;gap:3px}.word-work-status{font-size:11px}#app .word-work-headphones{min-height:28px;min-width:28px;width:28px;height:28px;font-size:19px}}
+@media(orientation:portrait){.word-work-item{grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,1fr) 40px}.word-work-pads{grid-template-columns:1fr 1fr;grid-template-rows:1fr}#app .word-pad{font-size:18px}.word-work-heading p{font-size:14px}#app .word-part{min-height:35px;font-size:22px}.word-work-status{font-size:12px}}
+@media(max-height:650px){#app .word-work-card{padding:7px 9px!important;gap:3px!important}#app .word-part{font-size:18px;min-width:35px;padding:3px 5px}.word-work-mode .word-work-heading{grid-template-rows:24px 16px!important}.word-work-mode .word-work-heading p{font-size:12px!important}}
+@keyframes wordHeadphonePulse{50%{transform:scale(1.12) rotate(12deg)}}
+#app .test-shell:has(.spelling-card) .test-workspace{grid-template-columns:minmax(0,1fr)!important}
+#app .test-shell:has(.spelling-card) .test-workspace>.reading-card{display:none!important}
+#app .test-shell:has(.spelling-card) .spelling-card{grid-column:1/-1!important}
+#app .test-shell:has(.review-card) .test-workspace{grid-template-columns:minmax(0,1fr) minmax(0,1fr)!important}
+#app .review-reference .independent-story p{margin:0 0 .25em!important;line-height:1.22!important}
+#app .review-card .review-item{grid-template-columns:minmax(0,1fr) max-content!important;grid-template-rows:minmax(0,1fr)!important;gap:4px 7px!important;align-items:center!important;padding:3px 5px!important}
+.review-stem{min-width:0;font-size:var(--review-font,20px);line-height:1.35;padding:3px 0}
+#app .review-stem .review-question-title{display:inline!important;float:none!important;margin:0 4px 0 0!important;font-size:14px!important;line-height:1.15!important}
+#app .review-stem p{display:inline!important;margin:0!important;line-height:1.35!important;font-size:var(--review-font,20px)!important}
+#app .review-item .review-options{grid-column:2!important;grid-row:1!important;display:flex!important;flex-flow:row nowrap!important;gap:4px!important;margin:0!important;align-items:center!important;justify-content:flex-end!important;min-width:max-content!important;width:max-content!important;max-width:none!important}
+#app .review-options button{flex:0 0 auto!important;font-size:16px!important;line-height:1.3!important;padding:5px 7px!important;min-height:36px!important;min-width:max-content!important;width:max-content!important;white-space:nowrap!important}
+#app .review-question-title .question-headphone{vertical-align:middle;margin:0 4px 0 0!important}
+@media(max-width:1100px) and (orientation:landscape){#app .review-options button{padding-left:3px!important;padding-right:3px!important}}
+/* Keep the two landing pads together and size each to its text. */
+.word-work-pads{display:flex!important;flex-flow:row nowrap;align-items:center;justify-content:center;gap:6px;min-width:0}
+#app .word-work-pads .word-pad{flex:0 1 auto;width:max-content;max-width:calc((100% - 6px)/2);min-width:44px;min-height:40px;height:auto;padding:5px 8px;font-size:clamp(16px,1.65vw,23px);line-height:1.1;overflow-wrap:normal}
+@media(max-height:650px){#app .word-work-pads .word-pad{font-size:18px;min-height:34px;padding:4px 6px}}
+@media(orientation:portrait){#app .word-work-pads .word-pad{font-size:19px;min-height:36px;padding:4px 8px}}
+@media(orientation:portrait){
+ #app .review-card .review-item{grid-template-columns:minmax(0,1fr)!important;grid-template-rows:minmax(0,1fr) auto!important;gap:2px!important;padding:2px 5px!important}
+ #app .review-stem{grid-column:1;grid-row:1;line-height:1.25}
+ #app .review-stem p{line-height:1.25!important}
+ #app .review-item .review-options{grid-column:1!important;grid-row:2!important;justify-self:center;justify-content:center!important}
+ #app .review-options button{min-height:32px!important;padding:3px 7px!important;line-height:1.25!important}
+}
+/* Keep starts above the pictures and endings below them without changing tile IDs. */
+#app .word-work-card{grid-template-rows:auto auto minmax(0,1fr) auto auto!important}
+#app .word-work-card>.word-work-heading{grid-row:1}
+#app .word-work-card>.word-part-bank{display:contents}
+#app .word-work-card .word-part-pool{grid-column:1/-1;width:100%;min-width:0}
+#app .word-work-card .word-part-pool[data-word-pool="0"]{grid-row:2}
+#app .word-work-card>.word-work-grid{grid-row:3}
+#app .word-work-card .word-part-pool[data-word-pool="1"]{grid-row:4;background:#eee3fa;border-color:#ad91c7}
+#app .word-work-card>.word-work-status{grid-row:5}
+#app .word-part[data-word-part$="-1"]{background:#e6d2fa;border-color:#9573b3;box-shadow:0 3px 0 #a18ab5;color:#3f2f50}
+#app .word-part.placed[data-word-part$="-1"]{background:#ded5e8;color:#61556c}
+#app .word-pad[data-word-pad$="b"]:not(.filled){background:#f0e4fc;border-color:#9873b2}
+#app .comprehension-card>p{display:none!important}
+#app .short-answer-question .tick-options{flex-flow:row wrap!important;align-content:start!important;align-items:start!important;justify-content:center;gap:6px!important}
+#app .short-answer-question .tick-option{flex:0 1 auto!important;width:max-content!important;max-width:100%!important;min-height:44px!important}
+#app .grade-P .test-workspace:has([data-extra-card="why"]){grid-template-columns:minmax(0,.48fr) minmax(0,.52fr)!important}
+
+/* All nine picture pads remain separate on short Chromebook windows. */
+@media(max-height:540px) and (min-width:1000px){
+ #app .word-work-card{padding:4px!important;gap:2px!important}
+ #app .word-work-mode .word-work-heading{grid-template-columns:auto minmax(0,1fr) auto;grid-template-rows:24px!important;gap:3px 10px!important}
+ #app .word-work-heading h2{font-size:20px!important;grid-column:1;grid-row:1}
+ #app .word-work-mode .word-work-heading p{grid-row:1!important;grid-column:2!important;font-size:12px!important}
+ #app .word-work-heading strong{grid-column:3;grid-row:1;font-size:14px;padding:2px 5px}
+ #app .word-work-card .word-part-pool{padding:1px 4px 3px;gap:3px}
+ #app .word-work-card .word-part-pool h3{font-size:12px}
+ #app .word-work-card .word-part{min-height:24px;min-width:30px;font-size:16px;padding:2px 5px}
+ #app .word-work-grid{grid-template-columns:repeat(9,minmax(0,1fr));grid-template-rows:minmax(0,1fr);gap:3px}
+ #app .word-work-item{grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,1fr) auto;padding:2px;gap:2px}
+ #app .word-work-item .word-work-pads{gap:3px}
+ #app .word-work-pads .word-pad{min-height:26px;min-width:32px;font-size:14px;padding:3px 4px}
+ #app .word-work-headphones{min-height:24px;min-width:24px;width:24px;height:24px;font-size:17px;left:21px;top:2px}
+ #app .word-work-status{font-size:10px;line-height:1.15}
+}

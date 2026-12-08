@@ -1,0 +1,193 @@
+/* Large square artwork gets a real media budget instead of spare narrow strips. */
+#app .test-shell .cvc-word-label{font-size:var(--glossary-word-font,36px)!important;line-height:1.4;padding:1px 0;width:100%;min-width:0;white-space:nowrap;text-align:center}
+#app .test-shell .cvc-tap-count{font-size:14px;line-height:1.2}
+#app .test-shell .cvc-covered small{font-size:13px;line-height:1.2}
+@media(orientation:portrait){#app .test-shell button.glossary-word.cvc-word-card{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr)}}
+#app .test-shell .picture-descriptions .extra-task-grid{align-content:stretch;grid-auto-rows:minmax(0,1fr)!important}
+#app .test-shell .picture-descriptions .extra-item{position:relative;display:flex;flex-direction:column;min-height:0!important;height:100%;padding:7px;gap:6px}
+#app .test-shell .picture-descriptions .extra-item-number{position:absolute;top:8px;left:8px;z-index:1;display:grid;place-items:center;min-width:23px;min-height:23px;padding:2px 5px;border-radius:6px;background:#fff8dfed;color:#345c48;font-size:14px;line-height:1.25}
+#app .test-shell .picture-descriptions .extra-item>.vocabulary-picture{flex:1;min-height:0!important;width:100%;height:100%;max-width:none!important;max-height:none!important;aspect-ratio:auto}
+#app .test-shell .picture-descriptions .extra-item>select{flex:none;width:100%;min-height:40px;font-size:16px}
+#app .test-shell .picture-descriptions .chosen-description{flex:none;font-size:14px;line-height:1.25}
+#app .test-shell .scene-sentences .extra-heading{display:flex;align-items:baseline;flex-wrap:wrap;gap:3px 12px}
+#app .test-shell .scene-sentences .extra-heading p{margin:0}
+#app .test-shell .section-save{display:none!important}
+#app .test-shell .section-save button{white-space:nowrap;min-height:38px;font-size:13px;padding:7px 10px}
+#app .test-shell .test-page-actions #nextBtn{display:inline-flex!important;align-items:center;justify-content:center;min-width:120px;min-height:40px}
+#app .test-shell .test-tools button[data-extra-view="glossary"],#app .test-shell .test-tools button[data-extra-view="listenSentences"],#app .test-shell .test-tools button[data-extra-view="listenFill"]{min-width:112px}
+#app .test-shell .test-tools button:has(.tab-complete),#app .test-shell .test-tools button:has(.tab-save){background:#ffd99a!important;border:2px solid #d58319!important;color:#234b3c!important}
+#app .test-shell .test-tools button:has(.tab-complete)[aria-pressed="true"],#app .test-shell .test-tools button:has(.tab-save)[aria-pressed="true"]{outline:3px solid #2a6048;outline-offset:-4px}
+#app .test-shell .test-tools button .section-tab-status.tab-complete,#app .test-shell .test-tools button .section-tab-status.tab-save{color:#563d13!important}
+#app .test-shell .completion-gem{display:inline-block;vertical-align:middle;margin-left:5px;font-size:18px;line-height:1.1}
+/* Read a sentence at a useful size; the remaining controls keep their place. */
+#app .sentence-listening-card .intro-sentence-grid{position:relative}
+#app .sentence-listening-card .intro-sentence-grid{grid-template-rows:repeat(3,minmax(0,1fr))}
+#app .sentence-listening-card .intro-sentence{grid-template-columns:36px clamp(80px,14vh,145px) minmax(0,1fr) 32px;font-size:22px}
+#app .sentence-listening-card .intro-sentence>.vocabulary-picture{max-width:none;width:100%;height:100%}
+#app .sentence-listening-card .intro-sentence{opacity:1!important}
+#app .sentence-listening-card .intro-sentence.has-heard:not(.is-playing){background:#ffd99a!important;border-color:#d58319!important;color:#234b3c!important;box-shadow:0 4px 0 #b77220!important}
+#app .character-button.has-heard:not(.is-playing){background:#ffd99a!important;border-color:#d58319!important;box-shadow:0 4px 0 #b77220!important}
+#app .test-shell .test-page-actions .sentence-save-action[hidden],#app #sentenceSaveLock[hidden]{display:none!important}
+#app .test-shell .test-page-actions .sentence-save-action:not([hidden]){display:inline-flex;align-items:center;gap:8px}
+#app .ready-lock[hidden]{display:none!important}
+#app .ready-save .ready-lock{display:inline-block;width:44px;height:44px;min-width:44px;font-size:0;line-height:0;filter:drop-shadow(0 2px 1px #69441255);animation:none!important;transform:none!important;pointer-events:auto!important}
+#app .ready-lock-art{transform-box:fill-box;transform-origin:center;animation:ready-save-spin 2s linear infinite}
+#app .ready-save:has(.ready-lock:not([hidden])){cursor:pointer}
+#app .ready-lock svg{display:block;width:100%;height:100%}
+#app [data-spelling-step="1"]:not(:disabled),[data-reading-next-word]:not(:disabled){background:linear-gradient(#f66a54,#c52f25)!important;border:2px solid #9d221d!important;color:white!important;box-shadow:0 5px 0 #7c1e19,0 7px 9px #42221733!important;transform:translateY(-2px);font-weight:700}
+#app [data-spelling-step="1"]:not(:disabled):active,[data-reading-next-word]:not(:disabled):active{transform:translateY(2px);box-shadow:0 1px 0 #7c1e19!important}
+#app .visible-requirement-checks{display:inline-flex;flex-wrap:wrap;gap:3px;vertical-align:middle}
+#app .requirement-chip{display:inline-block;min-width:23px;padding:1px 4px;border:1px solid #c78d31;border-radius:5px;background:#ffe2b4;color:#65491c;font:700 11px/1.35 Andika;text-align:center;white-space:nowrap}
+#app .requirement-chip.is-done{background:#1e6094;border-color:#1e6094;color:white}
+#app .visible-requirement-status{font-size:11px;line-height:1.35}
+#app .question-page-tools{grid-template-columns:auto minmax(0,1fr) auto;gap:5px;margin:3px 0;flex:none}
+#app .question-page-buttons{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:5px}
+#app .question-page-buttons>span{font-size:12px;margin-right:3px}
+#app .question-page-tools button{min-width:30px;min-height:32px;padding:3px 7px;font-size:14px;line-height:1.2;border:1px solid #6f8a61;border-radius:7px;background:linear-gradient(#fffce8,#e2eebf);color:#254d3d;box-shadow:0 3px #718e61}
+#app .question-page-tools button[aria-pressed=true]{background:#2b6650;color:white;box-shadow:0 1px #183d2d;transform:translateY(2px)}
+@keyframes ready-save-spin{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
+@media(prefers-reduced-motion:reduce){#app .ready-lock-art{animation:none}}
+#app #answerStatus strong{font-size:13px;color:#254e40}
+#app .test-page-foot{min-height:50px}
+#app #answerStatus{min-width:0;line-height:1.25}
+#app #auditBackToReading{display:inline-flex;align-self:center;font-size:16px;min-height:40px;padding:7px 12px;margin-bottom:8px}
+/* Keep the draggable names close to the model in one short strip. */
+#app .review-card{display:flex!important;flex-direction:column;gap:6px}
+#app .review-grid{display:grid;grid-template-rows:repeat(5,minmax(0,1fr));gap:5px;flex:1;min-height:0}
+#app .review-item{border:1px solid #d5dcc9;border-radius:10px;margin:0;padding:3px 8px 6px;min-height:0;min-width:0;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:3px 8px;align-items:center}
+#app .review-item legend{font-size:16px;font-weight:700;padding:0 4px}
+#app .review-item p{font-size:var(--review-font,22px);line-height:1.25;margin:0}
+#app .review-gap{color:#174f78;border-bottom:2px solid #b57d15;display:inline-block;min-width:40px;text-align:center}
+#app .review-options{display:flex;flex-wrap:wrap;gap:5px;max-width:100%}
+#app .review-options button{border:2px solid #b8781a;border-radius:8px;background:#ffe1aa;color:#304d3d;font-size:18px;line-height:1.2;min-height:36px;padding:5px 9px;box-shadow:0 3px #9f671d}
+#app .review-options button[aria-pressed=true]{background:#245d91;border-color:#1d4e7b;color:white;box-shadow:0 2px #163c60}
+@media(max-width:1100px){#app .review-item{grid-template-columns:1fr;gap:3px}#app .review-item p{font-size:var(--review-font,20px)}#app .review-options button{font-size:16px;min-height:30px;padding:3px 7px}}
+@media(max-height:650px){#app .review-item{padding:0 6px 3px;gap:2px 7px}#app .review-item legend{font-size:14px}#app .review-options button{font-size:16px;min-height:30px;padding:3px 7px}#app .review-grid{gap:3px}}
+#app .wide-review .review-item{grid-template-columns:minmax(0,1fr) auto!important}
+#app .test-workspace[data-test-view="review"]{grid-template-columns:minmax(0,.45fr) minmax(0,.55fr)!important}
+#app .review-reference>.independent-story{flex:1 1 auto!important}
+@media(orientation:portrait){#app .test-workspace[data-test-view="review"]{grid-template-columns:minmax(0,.5fr) minmax(0,.5fr)!important}#app .review-reference>.independent-story p{margin-bottom:.2em}}
+#app .bike-shell .bike-layout{grid-template-columns:minmax(0,1fr)!important;grid-template-rows:minmax(0,1fr) auto!important;gap:7px}
+#app .bike-shell .bike-bank{display:grid!important;grid-template-columns:auto minmax(0,1fr) auto;grid-template-rows:auto auto;gap:4px 12px;padding:7px 12px!important;justify-content:stretch!important;align-items:center;background-image:none}
+#app .bike-shell .bike-bank .pencil-mark,#app .bike-shell .bike-bank h2{display:none}
+#app .bike-shell #bikeCounter{grid-column:1;grid-row:1;font-size:13px;white-space:nowrap}
+#app .bike-shell .bike-choices{grid-column:2;grid-row:1;display:flex!important;flex-wrap:wrap;justify-content:center;gap:7px!important;min-width:0}
+#app .bike-shell .bike-choice{font-size:18px!important;min-height:40px!important;padding:5px 12px!important;white-space:nowrap}
+#app .bike-shell #bikeHelp{grid-column:1/3;grid-row:2;font-size:12px}
+#app .bike-shell .bike-bank>.ready-save{grid-column:3;grid-row:1/3}
+#app .bike-shell #auditBackToReading,#app .bike-shell #diagramBack{grid-column:1;grid-row:2;margin:0;font-size:13px;min-height:32px;padding:4px 8px}
+#app .bike-shell .bike-bank:has(#auditBackToReading) #bikeHelp,#app .bike-shell .bike-bank:has(#diagramBack) #bikeHelp{grid-column:2}
+@media(max-width:900px){#app .bike-shell .bike-bank{grid-template-columns:minmax(0,1fr) auto!important}#app .bike-shell .bike-choices{grid-column:1/-1;grid-row:1}#app .bike-shell #bikeCounter{grid-column:1;grid-row:2}#app .bike-shell #bikeHelp{display:none}#app .bike-shell .bike-bank>.ready-save{grid-column:2;grid-row:2}#app .bike-shell #auditBackToReading,#app .bike-shell #diagramBack{grid-column:1;grid-row:2;justify-self:center}#app .bike-shell .bike-choice{font-size:16px!important;min-height:36px!important;padding:4px 9px!important}}
+#app .sentence-audio-focus .intro-sentence:not(.is-playing){opacity:.12!important}
+#app .sentence-audio-focus .intro-sentence.is-playing{position:absolute;inset:0;z-index:3;display:grid!important;grid-template-columns:42px minmax(100px,.33fr) minmax(0,1fr) 44px!important;grid-template-rows:minmax(0,1fr);font-size:clamp(26px,3vw,44px)!important;line-height:1.4!important;padding:18px 18px 64px!important;background:#fff0be!important;border:3px solid #d39129;opacity:1!important;gap:16px!important;animation:sentence-grow .16s ease-out}
+#app .sentence-audio-focus .intro-sentence.is-playing .vocabulary-picture{max-width:none;max-height:none;width:100%;height:100%;min-height:0}
+#app .sentence-audio-stop{position:absolute;z-index:5;bottom:10px;right:12px;min-height:40px;padding:7px 12px;border:2px solid #9b6718;border-radius:9px;background:#fffdf2;color:#4f401d;font-size:16px}
+#app .sentence-audio-stop[hidden]{display:none!important}
+@keyframes sentence-grow{from{transform:scale(.96)}to{transform:scale(1)}}
+@media(prefers-reduced-motion:reduce){#app .sentence-audio-focus .intro-sentence.is-playing{animation:none}}
+/* Five sentence gaps stay together; wide screens may show all ten. */
+#app .listen-fill-card .listen-fill-grid{min-height:0;gap:6px 14px;align-content:stretch}
+#app .listen-fill-card .listen-fill-row{min-height:0!important;height:100%;padding:1px 0;align-items:center}
+#app .listen-fill-card .listen-fill-sentence{font-size:26px;line-height:1.3;overflow-wrap:break-word}
+#app .listen-fill-card .listen-fill-pad{font-size:.85em;min-height:40px;min-width:82px}
+#app .listen-fill-card .listen-fill-audio{box-sizing:border-box;width:44px;height:44px;min-width:44px;min-height:44px;max-height:44px;font-size:22px;line-height:1.1;padding:3px}
+@media(max-height:650px){#app .listen-fill-card .listen-fill-row{padding:0}#app .listen-fill-card .listen-fill-audio{width:40px;height:40px;min-height:40px;max-height:40px;padding:3px;font-size:22px}#app .listen-fill-card .listen-fill-pad{height:38px;min-height:38px;padding:4px 8px;vertical-align:middle}}
+/* Keep the mixed word tiles directly above the landing-pad area at every size. */
+#app .test-shell .listen-fill-card{display:grid!important;grid-template-columns:minmax(0,1fr);grid-template-rows:auto auto minmax(0,1fr) auto;gap:8px}
+#app .listen-fill-card>.extra-heading{grid-column:1;grid-row:1}
+#app .listen-fill-card>.listen-fill-bank{grid-column:1;grid-row:2;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;align-content:center;min-height:0;gap:7px;padding:6px 10px}
+#app .listen-fill-card>.listen-fill-bank:empty{display:none}
+#app .listen-fill-card>.listen-fill-bank .listen-word-tile{min-width:0;min-height:40px;font-size:22px;line-height:1.25;padding:5px 14px}
+#app .listen-fill-card>.listen-fill-grid{grid-column:1;grid-row:3}
+#app .listen-fill-card>.intro-status{grid-column:1;grid-row:4}
+@media(max-height:650px){#app .test-shell .listen-fill-card{gap:5px}#app .listen-fill-card>.listen-fill-bank{gap:5px;padding:4px 8px}#app .listen-fill-card>.listen-fill-bank .listen-word-tile{min-height:36px;font-size:20px;padding:4px 10px}}
+/* Picture descriptions expand beside the picture, never over it. */
+#app .native-picture-select{display:none!important}
+#app .picture-choice-button{display:flex;align-items:center;justify-content:space-between;gap:7px;flex:none;width:100%;padding:9px 12px;min-height:44px;border:2px solid #bd870d;border-radius:9px;background:#fff0a2;color:#354b3d;text-align:left;font-size:17px;line-height:1.3;box-shadow:none;white-space:normal}
+#app .picture-choice-button.has-answer{background:#1c639c;border-color:#174b75;color:white}
+#app .picture-option-panel[hidden]{display:none!important}
+#app .picture-choice-open>.extra-item:not(.choice-open){display:none!important}
+#app .picture-answer-open>.extra-heading,#app .picture-answer-open>.activity-item-pager{display:none!important}
+#app .picture-choice-open>.choice-open{grid-column:1/-1;grid-row:1/-1;display:grid!important;grid-template-columns:minmax(0,.48fr) minmax(0,.52fr);grid-template-rows:minmax(0,1fr);gap:12px}
+#app .picture-choice-open>.choice-open>.vocabulary-picture{grid-column:1;grid-row:1;min-height:0!important}
+#app .picture-choice-open>.choice-open>.picture-choice-button{display:none}
+#app .picture-option-panel{grid-column:2;grid-row:1;min-height:0;display:flex;flex-direction:column;gap:7px;align-items:stretch}
+#app .picture-option-list{display:flex;flex-direction:column;gap:7px;min-height:0}
+#app .picture-option{font-size:20px;line-height:1.3;min-height:38px;padding:8px 10px;text-align:left;white-space:normal;border:2px solid #c88d25;border-radius:9px;background:#fff0ba;color:#304f3c;box-shadow:none}
+#app .picture-option[aria-selected=true]{background:#1c639c;border-color:#174b75;color:white}
+#app .picture-option-close{font-size:13px;min-height:30px;padding:5px 8px;align-self:flex-start;flex:none;border:1px solid #9cab8a;border-radius:8px;background:#f6faee;color:#325140;box-shadow:none}
+/* Short names and colours get compact answer buttons. */
+#app .test-shell .tick-options{display:flex!important;flex-direction:row!important;flex-wrap:wrap;gap:9px;align-content:flex-start;justify-content:flex-start}
+#app .test-shell .tick-options .tick-option{flex:0 1 auto!important;width:auto!important;min-width:0;min-height:44px;padding:8px 14px;max-width:100%;font-size:22px}
+#app .test-shell .side-answer-question .tick-question-body{display:grid!important;grid-template-rows:minmax(0,1fr);justify-content:center;align-items:start;gap:16px!important}
+#app .test-shell .side-answer-question .question-illustration{grid-column:1;grid-row:1;min-height:0!important;width:100%;height:100%;max-height:none!important;object-fit:contain}
+#app .test-shell .side-answer-question .tick-options{grid-column:2;grid-row:1;flex-direction:column!important;align-items:flex-start;max-width:none}
+#app .test-shell .side-answer-question .tick-option{font-size:24px}
+#app .audit-page-buttons{display:flex;flex-wrap:wrap;gap:4px;align-items:center}
+#app .audit-page-buttons button{min-width:34px;min-height:36px;padding:4px 8px;border:1px solid #577962;border-radius:8px;background:linear-gradient(#f9fff1,#d9e9c7);color:#254c38;box-shadow:0 3px 0 #6e8a5b;font:700 16px Andika;line-height:1.3}
+#app .audit-page-buttons button[aria-pressed=true]{background:linear-gradient(#38765a,#24523f);color:white;box-shadow:0 1px 0 #133427;transform:translateY(2px)}
+#app .whole-word-picture-card{display:flex;flex-direction:column;gap:7px}
+#app .whole-word-picture-card>.picture-pairs{flex:1;min-height:0;display:grid;align-items:stretch;gap:10px}
+#app .whole-word-picture-card .picture-pair{display:flex;flex-direction:column;min-height:0;max-height:none;height:100%;gap:7px}
+#app .whole-word-picture-card .picture-pair>.vocabulary-picture{flex:1;min-height:0!important;width:100%;height:100%;max-height:none!important;max-width:none!important}
+#app .whole-word-picture-card .picture-pad{flex:none;min-height:44px;max-height:58px;max-width:100%;align-self:center;font-size:21px}
+#app .whole-word-picture-card .picture-word-bank[hidden]{display:none!important}
+#app .test-workspace[data-test-view="readSentences"]{grid-template-columns:minmax(0,1fr)!important;grid-template-rows:minmax(0,1fr)!important}
+#app .test-workspace[data-test-view="readSentences"]>.test-card:not(.independent-sentence-card){display:none!important}
+#app .test-shell .test-workspace[data-test-view="readSentences"]>.test-card.independent-sentence-card{display:flex!important;grid-column:1/-1!important;grid-row:1/-1!important}
+#app .test-workspace[data-test-view="listenFillNext"]{grid-template-columns:minmax(0,1fr)!important;grid-template-rows:minmax(0,1fr)!important}
+#app .test-workspace[data-test-view="listenFillNext"]>.test-card:not(.listen-fill-card){display:none!important}
+#app .test-workspace[data-test-view="listenFillNext"]>.listen-fill-card{display:grid!important;grid-column:1/-1;grid-row:1/-1}
+#app .independent-sentence-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:repeat(3,minmax(0,1fr));gap:10px 14px;flex:1;min-height:0}
+#app .independent-sentence{display:grid;grid-template-columns:28px clamp(70px,13vh,140px) minmax(0,1fr) auto;grid-template-rows:minmax(0,1fr);align-items:center;min-height:0;min-width:0;text-align:left;gap:9px;padding:8px 10px;border:2px solid #9bb89a;border-radius:12px;background:#f8fcf1;box-shadow:0 3px #83a08b;color:#214c40;font:var(--independent-sentence-font,24px)/1.35 Andika}
+#app .independent-sentence>.vocabulary-picture{height:100%;width:100%;max-width:none;min-height:0}
+#app .independent-sentence.has-read{background:#ffd99a;border-color:#d58319;box-shadow:0 4px #b77220}
+#app .independent-sentence:disabled{opacity:1}
+#app .independent-sentence-number{font-weight:700}
+#app .independent-read-check{font-size:14px;white-space:nowrap;border:1px solid #a6b594;border-radius:7px;padding:5px;background:#fffaf0}
+@media(max-width:900px){#app .independent-sentence{position:relative;grid-template-columns:22px 62px minmax(0,1fr);gap:6px;padding:7px 8px 22px}#app .independent-read-check{position:absolute;right:7px;bottom:4px;font-size:11px;padding:1px 5px}}
+#app .test-shell:has(.independent-sentence-card) #teacherVoiceBtn{display:none!important}
+#app button:is([data-extra-step="1"],[data-picture-step="1"],[data-sentence-step="1"]):not(:disabled){background:linear-gradient(#f66a54,#c52f25)!important;border:2px solid #9d221d!important;color:#fff!important;box-shadow:0 5px 0 #7c1e19,0 7px 9px #42221733!important;transform:translateY(-2px);font-weight:700}
+#app button:is([data-extra-step="1"],[data-picture-step="1"],[data-sentence-step="1"]):not(:disabled):active{transform:translateY(2px);box-shadow:0 1px 0 #7c1e19!important}
+@media(max-height:650px){#app .sentence-listening-card .intro-sentence{font-size:18px!important}#app .independent-sentence{gap:6px;padding:5px 8px}.independent-read-check{font-size:12px!important}}
+@media(max-height:650px){#app .test-shell .picture-descriptions .extra-item>select{font-size:14px;min-height:36px}#app .test-shell .test-tools button[data-extra-view]{min-height:42px}#app .test-shell .picture-descriptions .extra-item{padding:5px;gap:4px}}
+/* Larger word navigation, with distinct raised Back and Next controls. */
+#app [data-spelling-step]{min-height:50px!important;padding:10px 15px!important;font-size:21px!important;font-weight:700!important;border-radius:10px!important;white-space:nowrap}
+#app [data-spelling-step="-1"]{background:linear-gradient(#79a86b,#416f39)!important;border:2px solid #31592c!important;color:white!important;box-shadow:0 5px 0 #294c25,0 7px 9px #213b2233!important;transform:translateY(-2px)}
+#app [data-spelling-step="-1"]:not(:disabled):active{transform:translateY(2px);box-shadow:0 1px 0 #294c25!important}
+#app [data-spelling-step="-1"]:disabled{background:linear-gradient(#c5d9bd,#a9c19f)!important;color:#536b4c!important;border-color:#8fa585!important;box-shadow:0 4px 0 #84997a!important;opacity:1}
+@media(max-width:900px),(max-height:650px){#app [data-spelling-step]{font-size:18px!important;min-height:44px!important;padding:8px 11px!important}}
+#app .test-shell .spelling-card .spelling-letter-bank{gap:8px;align-content:center;flex-wrap:wrap}
+#app .test-shell .spelling-card .letter-tile{min-width:56px!important;min-height:58px!important;font-size:32px!important;padding:8px 10px!important}
+#app .test-shell .spelling-card .letter-slot{min-height:62px!important;font-size:32px!important;padding:6px 9px!important;max-width:90px}
+@media(max-width:900px),(max-height:650px){#app .test-shell .spelling-card .letter-tile{min-width:48px!important;min-height:52px!important;font-size:28px!important;padding:6px 8px!important}#app .test-shell .spelling-card .letter-slot{min-height:56px!important;font-size:28px!important}}
+#app .test-shell .spelling-card.spelling-short.spelling-wide{grid-template-columns:minmax(0,.38fr) minmax(0,.62fr)!important;grid-template-rows:auto auto auto minmax(min-content,1fr) auto auto auto!important;gap:5px 12px}
+#app .test-shell .spelling-short.spelling-wide>.spelling-word-nav{grid-column:2!important}
+#app .test-shell .spelling-short.spelling-wide>.spelling-word-pager{grid-column:2!important;gap:5px;font-size:11px}
+#app .test-shell .spelling-short.spelling-wide>.spelling-picture-row{grid-column:1!important;grid-row:2/7!important;min-height:0;padding-bottom:38px}
+#app .test-shell .spelling-short.spelling-wide>.spelling-letter-bank{align-self:start;min-height:min-content;position:relative}
+#app .test-shell .spelling-short.spelling-wide>.spelling-tip{align-self:end;position:relative;margin:0;line-height:1.25}
+@media(max-width:1100px){#app .spelling-word-pager [data-spelling-step]{font-size:18px!important;min-height:44px!important;padding:8px 11px!important}}
+@media(max-height:650px){#app .test-shell .spelling-card .spelling-letter-bank{gap:5px}#app .test-shell .spelling-card .letter-tile{min-width:44px!important;min-height:48px!important;font-size:26px!important;padding:5px 7px!important}#app .test-shell .spelling-card .letter-slot{min-height:52px!important;font-size:26px!important}#app .test-shell .spelling-card.spelling-short.spelling-wide{gap:4px 10px}#app .test-shell .spelling-word-pager [data-spelling-step]{font-size:18px!important;line-height:1.2!important;min-height:44px!important;padding:7px 10px!important}}
+#app .test-shell .spelling-card .letter-slot{min-width:44px!important}
+@media(max-width:900px){#app .test-shell .spelling-short.spelling-wide>.spelling-word-nav,#app .test-shell .spelling-short.spelling-wide>.spelling-word-pager{grid-column:1/-1!important}#app .test-shell .spelling-short.spelling-wide>.spelling-picture-row{grid-row:4/7!important}}
+@media(max-height:650px){#app .test-shell .test-tools{gap:4px}#app .test-shell .test-tools>button{min-height:40px!important;padding:5px 9px!important;font-size:14px!important}#app .test-shell .section-tab-status.tab-empty{display:none!important}#app .test-shell .spelling-card.spelling-short.spelling-wide{gap:3px 10px}#app .test-shell .title-and-capture .wordmark{font-size:27px!important}}
+@media(max-height:650px){#app .test-shell .title-and-capture .wordmark{font-size:22px!important;line-height:1.05}#app .test-shell .title-and-capture .wordmark small{font-size:8px;margin-bottom:3px}}
+#app .test-workspace[data-test-view="spelling"]{grid-template-columns:minmax(0,.43fr) minmax(0,.57fr)!important}
+#app .test-workspace[data-test-view="spelling"]>.reading-card{grid-column:1!important;grid-row:1!important}
+#app .test-workspace[data-test-view="spelling"]>.spelling-card{grid-column:2!important;grid-row:1!important}
+#app .test-shell .spelling-card.spelling-tighter{padding:9px!important;gap:3px 10px!important}
+#app .test-shell .spelling-tighter .spelling-letter-bank{gap:5px}
+#app .test-shell .spelling-tighter .letter-tile{min-width:44px!important;min-height:48px!important;font-size:26px!important;padding:5px 7px!important}
+#app .test-shell .spelling-tighter .letter-slot{min-height:52px!important;font-size:26px!important}
+#app .test-shell .spelling-tighter .spelling-word-nav button{min-height:27px!important;min-width:27px!important;font-size:12px!important;padding:2px 5px!important}
+#app .test-shell .spelling-tighter .spelling-word-pager [data-spelling-step]{font-size:18px!important;min-height:44px!important;line-height:1.2!important;padding:7px 10px!important}
+
+/* A divider belongs beneath the complete review question and its choices. */
+#app .review-item{border:0;border-bottom:2px solid #91a48a;border-radius:0;padding:4px 5px 7px;display:grid;grid-template-columns:auto minmax(0,1fr);grid-template-rows:auto auto;gap:3px 8px;align-items:center}
+#app .review-question-title{grid-column:1;grid-row:1;font-size:16px;line-height:1.2;margin:0;font-weight:700}
+#app .review-item p{grid-column:2;grid-row:1}
+#app .review-item .review-options{grid-column:1/-1;grid-row:2}
+#app .wide-review .review-item{grid-template-columns:auto minmax(0,1fr) auto!important;grid-template-rows:minmax(0,1fr)}
+#app .wide-review .review-item .review-options{grid-column:3;grid-row:1}
+@media(max-height:650px){#app .review-item{padding:1px 4px 5px;gap:2px 6px}#app .review-question-title{font-size:14px}}

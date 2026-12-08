@@ -1,0 +1,1 @@
+window.QUESTION_VISUAL_ART=window.CAVE_MEDIA.atlases;

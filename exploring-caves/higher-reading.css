@@ -1,0 +1,70 @@
+.higher-review-card{display:flex!important;flex-direction:column;min-height:0;gap:9px;overflow:hidden;--higher-review-font:22px}
+.higher-review-card .extra-heading{flex:none;margin:0}.higher-review-card .extra-heading p{font-size:13px;line-height:1.25;margin:4px 0}
+.higher-review-pages{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px;flex:none}
+.higher-review-pages button{font:700 13px Andika,Arial,sans-serif;padding:6px 3px;min-height:30px;border:1px solid var(--border,#738a76);border-radius:7px;background:#fff}
+.higher-review-pages button[aria-pressed=true]{outline:2px solid var(--ink,#244c3c);outline-offset:-2px;background:#eef3e7}.higher-review-pages button.is-answered{background:#ffe0a9}
+.higher-review-question{flex:1;display:flex;flex-direction:column;gap:8px;min-height:0;overflow:hidden}
+.higher-review-question h3{font-size:var(--higher-review-font);line-height:1.15;margin:0}.higher-review-question>p{font-size:var(--higher-review-font);line-height:1.25;margin:0}
+.higher-review-options{display:flex;flex-wrap:wrap;align-content:start;gap:7px;min-height:0}
+.higher-review-options button{font-family:inherit;font-size:calc(var(--higher-review-font) * .88);line-height:1.2;text-align:left;padding:8px 10px;border:2px solid #9bada0;border-radius:9px;max-width:100%;background:#fff;min-height:36px}
+.higher-review-options button[aria-pressed=true]{background:#fbc16b;border-color:#9b641d}.higher-review-options button:disabled{opacity:1}
+.higher-review-evidence{padding:7px;border-left:4px solid #d5aa35;background:#fff7d5}
+.higher-reading-active #app .test-workspace[data-test-view=review]{grid-template-columns:minmax(0,.59fr) minmax(0,.41fr)!important}
+.higher-reading-book .reading-card .test-card-head{flex-wrap:wrap;min-width:0}
+.higher-reading-active #app .test-workspace:not([data-test-view=story]) .reading-card .tick-questions{display:none!important}
+.higher-reading-book .reading-card .test-card-head>div{min-width:0}
+.higher-reading-book .reading-card .test-card-head h1{overflow-wrap:anywhere}
+.higher-reading-book .higher-text-question .tick-question-body{display:block!important;min-width:0!important}
+.higher-reading-book .higher-text-question .tick-question-image,.higher-reading-book .higher-text-question .question-illustration{display:none!important}
+.higher-reading-book .higher-text-question .tick-options{width:100%!important;max-width:100%!important;min-width:0!important;display:flex!important;flex-direction:column!important;gap:4px!important}
+.higher-reading-book .higher-text-question .tick-option{min-width:0!important;max-width:100%!important;white-space:normal!important;font-size:15px!important;line-height:1.15!important;padding:4px!important}
+@media(max-height:560px){
+ .higher-reading-active #app .test-workspace[data-test-view=review]{grid-template-columns:minmax(0,.60fr) minmax(0,.40fr)!important}
+ .higher-reading-active #app .independent-story>p{line-height:inherit!important;margin-top:0!important;margin-bottom:0!important}
+ .higher-reading-active #app .reading-card .test-card-head>div>p{display:none!important}
+ .higher-reading-active #app .reading-card .test-word-count{display:none!important}
+ .higher-reading-active #app .test-shell.sentence-lines-mode .language-fields>.sentence-row{line-height:1.2!important;padding:1px 3px!important}
+ .higher-reading-active #app .test-shell.sentence-lines-mode .language-fields>.sentence-row>span:last-child{padding-bottom:0!important;line-height:1.2!important}
+ .higher-reading-active #app .test-shell.sentence-lines-mode .language-fields select{min-height:23px!important}
+ .higher-reading-active #app .language-card .test-card-head p{display:none!important}
+ .higher-reading-active #app .language-card .test-card-head h2{font-size:19px!important;line-height:1.1!important;margin:0!important}
+ .higher-reading-active #app .reading-card.review-reference .independent-story{line-height:1.14!important}
+ .higher-reading-active #app .higher-review-pages{grid-template-columns:repeat(6,minmax(0,1fr))!important;gap:3px!important}
+ .higher-reading-active #app .test-shell.sentence-lines-mode .language-fields{gap:3px!important}
+ .higher-reading-active #app .test-shell.sentence-lines-mode .language-fields>.sentence-row{line-height:1.35!important;padding:2px 4px!important}
+ .higher-reading-active #app .test-shell.sentence-lines-mode .language-fields>.sentence-row>span:last-child{padding-bottom:4px!important}
+ .higher-reading-active #app .test-shell.sentence-lines-mode .language-fields select{min-height:25px!important;padding:1px 23px 1px 6px!important;line-height:1.2!important}
+ .higher-reading-active #app .topbar{padding:3px 6px!important;gap:3px!important;min-height:0!important}
+ .higher-reading-active #app .title-and-capture{min-height:25px!important;height:auto!important}
+ .higher-reading-active #app .wordmark{font-size:19px!important;line-height:1.1!important}.higher-reading-active #app .wordmark small{display:none!important}
+ .higher-reading-active #app .top-info{gap:4px!important;min-height:28px!important;padding:0!important}
+ .higher-reading-active #app .top-info button,.higher-reading-active #app .top-info .badge,.higher-reading-active #app .capture-progress-pdf{font-size:11px!important;min-height:25px!important;height:auto!important;padding:3px 5px!important;line-height:1.15!important}
+ .higher-reading-active #app .text-size-tools{height:27px!important;min-height:0!important;padding:0!important}
+ .higher-reading-active #app .test-tools,.higher-reading-active #app .test-tools button{min-height:28px!important;height:auto!important;font-size:11px!important;line-height:1.1!important;padding:3px 5px!important}
+ .higher-reading-active #app .test-tools .section-tab-status{font-size:9px!important;line-height:1!important}
+ .higher-reading-active #app .test-tools{padding:0!important}
+ .higher-reading-active #app .test-page-foot{min-height:40px!important;padding:3px 6px!important}
+ .higher-reading-active #app .test-page-actions button{min-height:34px!important;padding:4px 8px!important}
+ .higher-reading-active #app .reading-card .test-card-head{gap:5px!important;margin-bottom:4px!important;min-height:0!important}
+ .higher-reading-active #app .reading-card h1{font-size:19px!important;line-height:1.1!important;margin:0!important}
+ .higher-reading-active #app .reading-card .test-card-head p{font-size:11px!important;line-height:1.15!important;margin:3px 0!important}
+ .higher-reading-active #app .student-line-button,.higher-reading-active #app .story-word-count{font-size:11px!important;min-height:26px!important;padding:3px!important}
+ .higher-reading-active #app .reading-card.review-reference{padding:9px!important;gap:3px!important}
+ .higher-reading-active #app .reading-card.review-reference .test-card-head{margin-bottom:0!important}
+ .higher-reading-active #app .higher-review-evidence{padding:4px!important;margin-bottom:4px!important}
+}
+@media(max-height:560px){.higher-review-card{gap:5px}.higher-review-card .extra-heading h2{font-size:17px!important}.higher-review-card .extra-heading p{font-size:11px}.higher-review-pages button{font-size:11px;min-height:25px;padding:3px}.higher-review-options button{padding:5px 7px;min-height:29px}.higher-review-question{gap:5px}}
+@media(max-height:560px){
+ .higher-review-card .extra-heading{display:flex;align-items:center;justify-content:space-between;gap:6px}
+ .higher-review-card .extra-heading p{max-width:55%;margin:0}
+ .higher-review-question h3{display:none}
+ .higher-review-options{flex-direction:column;flex-wrap:nowrap;gap:4px}
+ .higher-review-options button{padding:3px 6px;min-height:27px;flex:none}
+ .higher-reading-active #app .higher-review-card .extra-heading p{font-size:11px!important;line-height:1.1!important}
+ .higher-reading-active #app .higher-review-card .higher-review-question>p{font-size:var(--higher-review-font)!important;line-height:1.2!important}
+ .higher-reading-active #app .higher-review-card .higher-review-options button{font-size:calc(var(--higher-review-font) * .88)!important;line-height:1.15!important;min-height:25px!important;padding:3px 6px!important;white-space:normal!important}
+ .higher-reading-active #app .higher-review-card .higher-review-question h3{display:none!important}
+ .higher-reading-active #app .higher-review-evidence{padding:2px 4px!important;margin:0 0 2px!important}
+ .higher-reading-active #app .test-shell.sentence-lines-mode .language-fields>.sentence-row{line-height:1.2!important;padding:1px 3px!important}
+ .higher-reading-active #app .test-shell.sentence-lines-mode .language-fields>.sentence-row>span:last-child{padding-bottom:0!important;line-height:1.2!important}
+}

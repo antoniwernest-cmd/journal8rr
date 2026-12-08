@@ -1,0 +1,70 @@
+/* One complete sentence per row. Dropdowns fit the visible label, not their longest option. */
+#app .test-shell.sentence-lines-mode .language-fields{grid-template-columns:minmax(0,1fr)!important;align-content:start!important;gap:8px!important}
+#app .test-shell.sentence-lines-mode .language-fields>.sentence-row{align-items:center!important;gap:5px!important;line-height:1.45!important;padding:3px 6px!important;min-height:0;white-space:nowrap!important}
+#app .test-shell.sentence-lines-mode .language-fields>.sentence-row>span:last-child{display:block!important;flex:0 0 auto!important;max-width:none!important;white-space:nowrap!important;overflow-wrap:normal!important;word-break:normal!important}
+#app .test-shell.sentence-lines-mode .language-fields .sentence-number{padding-top:0!important;align-self:center}
+#app .test-shell.sentence-lines-mode .language-fields select{display:inline-block!important;flex:none!important;width:var(--sentence-select-width,auto)!important;min-width:0!important;max-width:none!important;height:auto!important;min-height:36px!important;padding:3px 25px 3px 8px!important;vertical-align:middle!important;line-height:1.3!important;text-overflow:clip!important}
+#app .sentence-lines-mode .language-content{flex:1;min-height:0;gap:8px!important}
+#app .sentence-lines-mode .language-fields{flex:1;min-height:0}
+#app .sentence-lines-mode .sentence-word-bank{flex:none;min-height:0;padding:5px 9px!important}
+#app .sentence-lines-mode .language-card>.section-save{display:none!important}
+#app .sentence-lines-mode .language-card .sentence-part-tools{display:none!important}
+#app .sentence-lines-mode .language-card{gap:7px!important}
+#app .sentence-lines-mode .independent-story{line-height:1.22!important}
+#app .sentence-lines-mode .independent-story{height:auto!important;flex:1 1 auto!important;min-height:0!important}
+#app .sentence-lines-mode .independent-story p{line-height:inherit!important;margin:0 0 .2em!important}
+#app .sentence-lines-mode .top-info{gap:4px!important}
+#app .sentence-lines-mode .top-info .badge{font-size:11px!important;padding:4px 6px!important}
+#app .sentence-lines-mode .teacher-reading-entry{font-size:12px!important;padding:5px 7px!important;min-height:34px!important}
+#app .sentence-lines-mode .audit-toolbar button{min-height:34px!important;padding:4px 6px!important;font-size:12px!important}
+#app .sentence-lines-mode .audit-page-buttons button{min-width:30px!important;font-size:16px!important}
+#app .sentence-lines-mode .screen-mode{min-height:36px!important;padding:5px 7px!important}
+#app .sentence-lines-mode .text-size-tools{min-height:36px!important;padding:2px!important;gap:3px!important}
+#app .sentence-lines-mode .text-size-tools button{width:32px!important;min-width:32px!important;min-height:32px!important;height:32px!important;font-size:20px!important;padding:3px!important}
+#app .sentence-lines-mode .text-size-tools output{font-size:11px!important;min-width:34px!important}
+#app .sentence-lines-mode .test-tools{display:grid!important;grid-template-columns:repeat(var(--sentence-tool-columns,9),minmax(0,1fr))!important;align-items:stretch!important;gap:4px!important}
+#app .sentence-lines-mode .test-tools button{min-width:0!important;white-space:normal!important;width:100%!important}
+@media(max-width:900px){#app .sentence-lines-mode .test-tools{grid-template-columns:repeat(6,minmax(0,1fr))!important}}
+#app .sentence-lines-mode .language-card>.test-card-head{align-items:center!important;gap:8px!important;flex:none!important}
+#app .sentence-lines-mode .language-card>.test-card-head>div{min-width:0;flex:1}
+#app .sentence-lines-mode .language-card .test-card-head p{display:none!important}
+#app .sentence-lines-mode .language-card .sentence-word-bank{display:flex!important;flex:0 1 auto!important;flex-wrap:wrap;gap:4px 12px;justify-content:center!important;width:max-content;max-width:43%;font-size:18px!important;line-height:1.3!important;padding:4px 8px!important;margin:0!important}
+#app .sentence-lines-mode .language-card .sentence-word-bank span{flex:none!important}
+#app .sentence-lines-mode .language-card[data-sentence-rows="6"] h2{font-size:23px!important}
+#app .sentence-lines-mode .language-card[data-sentence-rows="6"] .test-card-head p{display:none!important}
+#app .sentence-lines-mode .language-card[data-sentence-rows="6"] .language-fields{gap:4px!important}
+#app .sentence-lines-mode .language-card[data-sentence-rows="6"] .sentence-row{padding:0 5px!important}
+#app .sentence-lines-mode .language-card[data-sentence-rows="6"] select{min-height:32px!important}
+#app .sentence-lines-mode .language-fields{grid-auto-rows:max-content!important}
+#app .sentence-lines-mode .test-tools button{min-height:36px!important;padding:4px 8px!important;font-size:12px!important;line-height:1.25!important}
+#app .sentence-lines-mode .test-tools .activity-completion{font-size:10px!important;margin-top:2px!important}
+#app .sentence-lines-mode .language-fields select{appearance:none!important;background-image:linear-gradient(45deg,transparent 50%,currentColor 50%),linear-gradient(135deg,currentColor 50%,transparent 50%)!important;background-position:calc(100% - 13px) 52%,calc(100% - 8px) 52%!important;background-size:5px 5px!important;background-repeat:no-repeat!important}
+#app .sentence-lines-mode .language-fields select{letter-spacing:normal!important}
+#app .sentence-lines-mode .test-workspace[data-sentence-layout="wide"]{grid-template-columns:minmax(0,1fr)!important;grid-template-rows:minmax(0,1fr) var(--sentence-answer-height,60%)!important}
+#app .sentence-lines-mode .test-workspace[data-sentence-layout="wide"]>.reading-card{grid-column:1!important;grid-row:1!important}
+#app .sentence-lines-mode .test-workspace[data-sentence-layout="wide"]>.language-card{grid-column:1!important;grid-row:2!important}
+#app .sentence-lines-mode .test-workspace[data-sentence-layout="wide"] .inline-story-picture{display:none!important}
+#app .sentence-lines-mode .test-workspace[data-sentence-layout="wide"] .independent-story{line-height:1.22!important}
+#app .sentence-lines-mode .test-workspace[data-sentence-layout="wide"] .independent-story{height:auto!important;flex:1 1 auto!important;min-height:0!important}
+#app .sentence-lines-mode .test-workspace[data-sentence-layout="wide"] .test-card-head p{display:none!important}
+#app .sentence-lines-mode .test-workspace[data-sentence-layout="wide"] .language-card h2{font-size:22px!important}
+#app .review-stem>.question-headphone{vertical-align:middle;margin:0 5px 0 0!important}
+#app .review-item .review-stem{display:flex!important;align-items:center!important;gap:5px!important;min-height:44px!important;line-height:1.35!important}
+#app .review-item .review-stem p{display:block!important;flex:1;min-width:0;line-height:1.35!important;margin:0!important}
+#app .sentence-lines-mode .language-card[data-sentence-fallback]{padding:4px!important;gap:4px!important}
+#app .sentence-lines-mode .language-card[data-sentence-fallback] h2{font-size:20px!important}
+#app .sentence-lines-mode .language-card[data-sentence-fallback] .language-fields{gap:1px 8px!important}
+#app .sentence-lines-mode .language-card[data-sentence-fallback] .sentence-row{padding:0 3px!important}
+#app .sentence-lines-mode .language-card[data-sentence-fallback] select{min-height:28px!important;padding-top:2px!important;padding-bottom:2px!important}
+#app .sentence-lines-mode .language-card[data-sentence-fallback] .sentence-word-bank{font-size:16px!important;padding:3px 6px!important}
+@media(max-height:650px){#app .test-shell.sentence-lines-mode .language-fields{gap:5px!important}#app .test-shell.sentence-lines-mode .language-fields select{min-height:30px!important}#app .test-shell.sentence-lines-mode .language-fields>.sentence-row{padding:0 5px!important}#app .sentence-lines-mode .language-card .test-card-head p{display:none!important}#app .sentence-lines-mode .language-card h2{font-size:23px!important}#app .sentence-lines-mode .sentence-word-bank{padding:3px 7px!important;font-size:18px!important;line-height:1.3!important}}
+@media print{#app .test-shell.sentence-lines-mode .language-fields>.sentence-row{font-size:11px!important}#app .test-shell.sentence-lines-mode .language-fields select{font-size:11px!important;min-height:20px!important}}
+@media(max-height:540px){
+ #app .sentence-lines-mode .language-card[data-sentence-rows="6"]{padding-top:3px!important;padding-bottom:3px!important;gap:3px!important}
+ #app .sentence-lines-mode .language-card[data-sentence-rows="6"] h2{font-size:18px!important}
+ #app .sentence-lines-mode .language-card[data-sentence-rows="6"] .sentence-word-bank{font-size:14px!important;padding:2px 4px!important}
+ #app .test-shell.sentence-lines-mode .language-card[data-sentence-rows="6"] .language-fields{gap:3px!important}
+ #app .test-shell.sentence-lines-mode .language-card[data-sentence-rows="6"] select{min-height:24px!important;padding-top:1px!important;padding-bottom:1px!important}
+ #app .test-shell.sentence-lines-mode .language-card[data-sentence-rows="6"] .sentence-row{line-height:1.2!important}
+}
+

@@ -1,0 +1,15 @@
+EXPLORING CAVES - DECEMBER 8 REVISION
+
+Problem: Mia’s helmet lamp goes out as her boot slips at a wet step. She holds the rail and cannot go on without a working light of her own.
+Solution: Ben finds the spare lamp in his bag and gives it to Mia. Joe checks the beam and helps her pass the wet step using its dry part and the rail.
+
+All ten letter-level versions have been revised. Their content, vocabulary, sentence structure and comprehension demands increase across the levels. Questions and illustrations follow the same events. Complete recordings use explicit possessive pronunciations; the apostrophe is not read as a character. Earlier attempts retain their own passages, responses, word marks and completion records.
+
+Illustration file: exploring-caves/assets/illustrations/scenes-v2.png
+Created with the built-in image_gen tool using the earlier cave atlas as its edit target. Prompt specification:
+Edit the existing 10-panel cave story atlas. Preserve the same yellow-jacketed Mia, blue-jacketed Ben and green-jacketed adult guide Joe, in the same warm polished 3D illustration style. Exactly five columns and two rows. No text. All three lights work when they enter. Mia’s headlamp goes completely out as her boot slips at a wet visitor step; she grips the rail and stops without falling. Ben and Joe’s headlamps remain on. Joe stays beside Mia while Ben finds a yellow handheld spare flashlight in his own bag. Ben gives it to Mia, Joe checks its beam, and Mia lights her dry foothold while holding the rail. They continue together and finish in daylight. Ten scenes in order: meeting, packing spare in Ben’s bag, walking in, seeing the wet step, Mia’s light failing/slipping, Ben finding spare, giving/checking spare, passing step carefully, observing rock shapes, thanking Ben outside. Maintain matching characters and safe visitor path with rail.
+
+ENDING PICTURE CORRECTION - DECEMBER 8, 2026
+Precise object edit of the atlas bottom-right daylight ending. Remove Mia’s failed headlamp and its band; leave her curly hair bare. Show Mia holding the same yellow spare flashlight, switched off in daylight. Preserve Ben, Joe, clothes, cave entrance and 3D story style. Return one square scene. Generated with built-in image_gen, then inserted into the ending cell without changing the other nine panels.
+Saved source: exploring-caves/assets/illustrations/ending-daylight-v3.png
+The story text, question IDs, scores, saved answers and the other nine scene panels are unchanged.
